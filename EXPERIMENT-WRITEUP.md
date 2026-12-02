@@ -1,20 +1,20 @@
 # Cheap proofs, expensive priors: a four-day AI-assisted research sprint
 
-*Draft, 2 December 2026. Numbers come from the three repositories' READMEs, logs and commit timestamps. Items marked **[FILL IN]** were not recorded and must come from the operator; nothing in them has been estimated. Drafted with Claude; not reviewed by a human mathematician.*
+*Draft, 2 December 2026. Numbers come from the three repositories' READMEs, logs and commit timestamps, local Claude Code and Codex session logs, and the Codex and Qualia usage dashboards and export. Items marked **[FILL IN]** were not recorded and must come from the operator; nothing in them has been estimated. Drafted with Claude; not reviewed by a human mathematician.*
 
 ## Summary
 
-Over four days (Sunday 29 November to Wednesday 2 December 2026), one operator (an economics MPhil student with no graph-theory or social-choice background) directed frontier AI systems at three kinds of mathematical target: machine-generated graph conjectures, long-listed human-curated conjectures, and one open question in computational social choice. The systems produced counterexamples, proofs, Lean 4 formalisations and brute-force checks at a pace one person could not match unaided.
+Over four days (Sunday 29 November to Wednesday 2 December 2026), one operator (an economics MPhil student; the graph-refutations repo records no graph-theory background) directed frontier AI systems at three kinds of mathematical target: machine-generated graph conjectures, long-listed human-curated conjectures, and one open question in computational social choice. The systems produced counterexamples, proofs, Lean 4 formalisations and brute-force checks at a pace one person could not match unaided.
 
-Nothing clearly new came out. Of nine written-up results, seven turned out to be already public or a variation of public work, and two (both from the open-question project) have not been checked against the literature. The part that got cheap was producing and proof-checking a result. The parts that did not were confirming the formal statement matches the intended one, and finding out whether anyone had already done it.
+Nothing clearly new came out. Of nine written-up results, seven turned out to be already public or a variation of public work, and two (both from the open-question project) have not been checked against the literature. The screen's 1,081 refutations and the eight counterexamples reported as issues are also unchecked for novelty. The part that got cheap was producing and proof-checking a result. The parts that did not were confirming the formal statement matches the intended one, and finding out whether anyone had already done it.
 
 ## What was run
 
 | | graph-refutations | wowii-results | approval-q13 (Project Edgeworth) |
 |---|---|---|---|
 | Target | 6,522 machine-generated conjectures (AutoGraphForge) | Two conjectures from the *Written on the Wall II* list (418b; 247 for cubic graphs) | Lackner–Skowron Open Question 13: justified representation with support monotonicity |
-| Dates (commits, UTC) | 29 Nov (repo opened 21:18); corrected 1 Dec | 30 Nov 21:27 to 1 Dec 11:57 | work 30 Nov to 2 Dec; public 2 Dec |
-| Models named in the repos | Claude Sonnet 5.5; Claude Opus 5.5 and GPT 6.1 Sol as reviewers | Claude Opus 5.5 (+ a second AI session as referee) | Claude; Codex (GPT 6.1) for re-runs and literature search |
+| Dates (commits, UTC) | 29 Nov (repo opened 21:18); corrected 1 Dec | 30 Nov 21:27 to 1 Dec 11:57 (framing edits 2 Dec) | work 30 Nov to 2 Dec; public 2 Dec |
+| Models named in the repos | Claude Sonnet 5.5; Claude Opus 5.5 and GPT 6.1 Sol as reviewers | Claude Opus 5.5 (+ a second AI session as referee) | Claude; Codex (GPT 6.1) for re-runs and literature search; the Qualia agent for GPU and exploratory runs |
 | Output | Screen of 6,423 testable statements; 5 detailed refutations; 8 issues reported to the source repo | Two proofs, each with Lean 4 (about 3,000 lines of Lean across both) | Two special-case proofs (two seats; seats ≥ voters); a map of failed shortcuts; no resolution |
 | Formal / computed checks | 3 Lean files (2,462 lines); independent re-implementation of the screen | Lean, no `sorry`; 418b also tested on all connected graphs up to 9 vertices by the AI referee (unpublished code) | Brute force: two-seat 136,727 profiles / 4,250,188 events; quota-one 37,120 profiles / 2,539,232 events; 0 failures (both re-run for this draft) |
 | Search effort | 1,081 refuted of 6,423 (16.8%); about 43 minutes of run time | n/a | Six threads logged: three abandoned, dead or parked, one audit completed, two unresolved (one of them yielded the two special-case proofs) |
@@ -40,7 +40,7 @@ Seven of the nine written-up results are known or derivative; none is confirmed 
    - 112 of the 1,081 refutations rely on a graph library's single-colour version of rainbow domination; at least one is not a refutation under the textbook definition.
    - One Lean file proves a statement with "planar" replaced by "outerplanar", because the implication was not proved.
    - In the social-choice project, the book's definition (support set may overlap the old ballot) is stronger than the 2019 paper's (disjoint), and an earlier simulation result had to be voided.
-3. **Novelty checking is the bottleneck, and AI search was unreliable at it.** Prior art was missed at first in two of the three projects (graph-refutations and wowii-results) and was found only after publication; the social-choice literature check has not turned up an overlap beyond one existence theorem, but it was coverage-limited. The sources were a gist, a 2018 paper about a different statement, and a repo pushed two days before.
+3. **Novelty checking is the bottleneck, and AI search was unreliable at it.** Prior art was missed at first in two of the three projects (graph-refutations and wowii-results): in wowii-results it was found only after the first publication, and in graph-refutations only after an earlier draft claimed none existed. The social-choice literature check has not turned up an overlap beyond one existence theorem, but it was coverage-limited. The sources were a gist, a 2018 paper about a different statement, and a repo pushed two days before.
 4. **Rediscovery is the expected outcome when many people use the same tools on the same lists.** The sources that already covered these results include other people's public repos from the same week. This sample cannot say whether that generalises, but it is what the cost structure predicts: when solving gets cheap, duplicated effort is the equilibrium, and the scarce things are problem selection off public lists and fast priority-checking.
 5. **The open-question project produced a map, not a result.** The two proved cases are the easy corners (two seats; seats at least voters, where JR reduces to covering every voter), and the work recorded several natural shortcuts that fail. No resolution of the general question, and no evidence that bounded search is better than unbounded search: that comparison was not run.
 
@@ -54,11 +54,11 @@ Seven of the nine written-up results are known or derivative; none is confirmed 
 
 ## Costs
 
-Recorded from local Claude Code and Codex session logs, 29 Nov to 2 Dec 2026 (GMT).
+Operator time and Claude tokens come from local Claude Code session logs; Codex tokens from local logs and the vendor dashboard; Qualia figures from its usage export and compute page. 29 Nov to 2 Dec 2026 (GMT).
 
 | Item | Value |
 |---|---|
-| Operator interaction time | 10 h 31 min across 217 operator messages, all recorded sessions (operator messages merged into blocks; a gap over 15 minutes starts a new block; a single-message block counts as zero) |
+| Operator interaction time | 10 h 31 min across 217 operator messages, in all recorded Claude and Codex sessions in the three project folders (operator messages merged into blocks; a gap over 15 minutes starts a new block; a single-message block counts as zero) |
 | By project (overlapping; do not add) | graph-refutations 3 h 26 min; wowii-results 2 h 09 min; Edgeworth 3 h 11 min, plus 1 h 42 min of publication and repository clean-up in a separate session |
 | Machine time | Far larger and mostly unattended: one Codex session ran from 30 Nov 17:49 to 1 Dec 10:52 on 3 operator messages |
 | Tokens, Claude (13 sessions) | 2.52 M output; 10.6 M cache write; 416 M cache read; 3,324 uncached input |
