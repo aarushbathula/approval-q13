@@ -63,13 +63,13 @@ Recorded from local Claude Code and Codex session logs, 29 Nov to 2 Dec 2026 (GM
 | Machine time | Far larger and mostly unattended: one Codex session ran from 30 Nov 17:49 to 1 Dec 10:52 on 3 operator messages |
 | Tokens, Claude (13 sessions) | 2.52 M output; 10.6 M cache write; 416 M cache read; 3,324 uncached input |
 | Tokens, Codex (Edgeworth folders) | 2.02 M input (uncached); 0.42 M output; 129 M cache read |
-| API-equivalent cost, Claude | About $187. All sessions ran on Opus 5.5 at medium or high effort (operator statement). Computed from the token counts above at list prices (Opus 5.5: $4 input, $20 output, $0.20 cache read per million tokens; cache writes taken as 1.25× input, a 5-minute-TTL assumption) |
+| API-equivalent cost, Claude | About $165 to $187. Mostly Opus 5.5 at medium or high effort, with some Sonnet 5.5 in graph-refutations (operator statement). $187 assumes everything ran on Opus; $165 assumes only the main graph-refutations session (557 k output tokens) ran on Sonnet. Computed from the token counts above at list prices (Opus 5.5: $4 input, $20 output, $0.20 cache read per million tokens; Sonnet 5.5: $2, $10, $0.10; cache writes taken as 1.25× input, a 5-minute-TTL assumption) |
 | Codex (all usage in the window) | 207.1 M tokens per the usage dashboard, which agrees with the local logs (206.8 M across the three folders). 94 credits, estimated by the vendor at US$3.77 across Codex, Work and ChatGPT, so an upper bound for Codex alone. Used through a university plan: no marginal cost to the operator |
 | Qualia agent (LLM calls) | US$39.84 over 2,646 requests and 341.8 M tokens (98% cached), 1 Dec 22:45 to 2 Dec 15:00 UTC, per the platform's usage export |
 | Qualia compute (GPU) | 25.36 credits, about US$25: 8×A100 for 1 h 05 min and L4 for 22 min (CPU time cost 0), drawn from an included allowance of 79 credits |
-| Total, API-equivalent | About $256: Claude 73%, Qualia LLM 16%, Qualia compute 10%, Codex under 2% |
-| Derived ratios | About $24 per recorded operator hour; about $28 per written-up result (nine written up, none confirmed new) |
-| Actual marginal cost | Codex $0 (university plan); compute from an included allowance; Claude plan fee **[FILL IN]** |
+| Total, API-equivalent | About $234 to $256: Claude 71–73%, Qualia LLM 16–17%, Qualia compute 10–11%, Codex under 2% |
+| Derived ratios | About $22 to $24 per recorded operator hour; about $26 to $28 per written-up result (nine written up, none confirmed new) |
+| Actual marginal cost | Claude Pro, £18 for the month (a flat fee that does not scale with usage); Codex $0 (university plan); compute from an included allowance |
 | Time from "result claimed" to "prior art found", per project | Above: 1 h 41 min (418b), about 46 min (247), within days (graph repo); Edgeworth not yet known |
 | Rough human-only estimate for the same output | **[FILL IN]** (state who estimated it and how) |
 
