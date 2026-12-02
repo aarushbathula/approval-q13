@@ -1,0 +1,17 @@
+{
+  "method": "cegis",
+  "n": 4,
+  "m": 4,
+  "k": 2,
+  "scope": "eight-profile diamond x chain, labelled background, all book events",
+  "status": "solver_unknown",
+  "cases": 1186,
+  "wall_seconds": 60.001432528999885,
+  "witness": null,
+  "deletions": {
+    "some": 0,
+    "every": 1724
+  },
+  "time_limit": 60.0,
+  "iteration_limit": 10000
+}

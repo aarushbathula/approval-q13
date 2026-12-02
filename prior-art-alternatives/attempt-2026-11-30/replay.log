@@ -1,0 +1,4 @@
+{"file": "dominance_trap_13.json", "committees_certified": 6, "po_priceable": [9, 10]}
+{"file": "bgp_example_D1.json", "committees_certified": 6, "po_priceable": [3, 5]}
+{"file": "book_A9_control.json", "committees_certified": 6, "po_priceable": [5, 6, 10, 12]}
+{"file": "cycle7_incumbent.json", "committees_certified": 35, "po_priceable": [13, 14, 44]}

@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "branch_extra": 8,
+      "second_addition": 2,
+      "sat": true,
+      "every_deletions": 16,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    }
+  ],
+  "diagnostics": [
+    "graphs=1",
+    "expected=90",
+    "sat=1",
+    "graphs_every_deletions=1",
+    "graphs_some_violations=0",
+    "graphs_full_some_deletions=0",
+    "graphs_competing_some=0"
+  ],
+  "witness": null
+}

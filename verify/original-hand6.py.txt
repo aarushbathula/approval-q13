@@ -1,0 +1,2 @@
+JR committees at A [('x', 'c', 'y', 'u'), ('x', 'c', 'y', 'v'), ('x', 'c', 'y', 'w')] forced {'c', 'x', 'y'}
+xuvw JR after voter 3 adds x,y: True  (lacks y => all-JR rule violates support monotonicity)

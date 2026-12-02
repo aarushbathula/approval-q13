@@ -1,0 +1,1 @@
+n=2 m=3 k=2 SF19 JR profiles=36 iters=1 kills=0 initially-empty=0 -> compatible

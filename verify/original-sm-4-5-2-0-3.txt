@@ -1,0 +1,1 @@
+n=4 m=5 k=2 SF19 EJR profiles=52360 iters=1 kills=0 initially-empty=0 -> compatible

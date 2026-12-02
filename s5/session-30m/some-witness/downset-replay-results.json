@@ -1,0 +1,10 @@
+{
+  "profiles": 512,
+  "literal_events": 3456,
+  "some_failures": 0,
+  "coverage_failures": 14,
+  "source_winner_survives": true,
+  "target_winner_count": 3,
+  "witness_coverage_repairs": 0,
+  "all_nonempty": true
+}

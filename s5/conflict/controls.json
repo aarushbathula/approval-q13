@@ -1,0 +1,49 @@
+[
+  {
+    "sat": false,
+    "clauses": 5,
+    "explicit_events": 1,
+    "assumption_checks": 0,
+    "name": "planted-unsat",
+    "deletions": 1,
+    "trace": [
+      {
+        "source": 0,
+        "target": 1,
+        "voter": 0,
+        "X": 1,
+        "removed": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "sat": true,
+    "clauses": 3,
+    "explicit_events": 1,
+    "assumption_checks": 4,
+    "name": "planted-sat",
+    "deletions": 0,
+    "trace": []
+  },
+  {
+    "sat": true,
+    "clauses": 6,
+    "explicit_events": 2,
+    "assumption_checks": 6,
+    "name": "overlap-required",
+    "deletions": 1,
+    "trace": [
+      {
+        "source": 0,
+        "target": 1,
+        "voter": 0,
+        "X": 3,
+        "removed": [
+          5
+        ]
+      }
+    ]
+  }
+]

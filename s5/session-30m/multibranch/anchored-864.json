@@ -1,0 +1,254 @@
+{
+  "method": "anchored-exhaustive",
+  "n": 8,
+  "m": 6,
+  "k": 4,
+  "scope": "4-voter cube; forced-committee seed; additions to fourth voter",
+  "status": "compatible_all",
+  "cases": 30,
+  "wall_seconds": 0.6727978000003532,
+  "expected": 30,
+  "records": [
+    {
+      "addition": 2,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 4,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 6,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 8,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 10,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 12,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 14,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 16,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 18,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 20,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 22,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 24,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 26,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 28,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 30,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 32,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 34,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 36,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 38,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 40,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 42,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 44,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 46,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 48,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 50,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 52,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 54,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 56,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 58,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    },
+    {
+      "addition": 60,
+      "sat": true,
+      "every_deletions": 30,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    }
+  ],
+  "witness": null
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "domain": "2-4-2",
+    "n": 2,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 1338,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "domain": "3-4-2",
+    "n": 3,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 20316,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "domain": "3-4-3",
+    "n": 3,
+    "m": 4,
+    "k": 3,
+    "source_witness_events": 24696,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "domain": "4-4-2",
+    "n": 4,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 111624,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "domain": "4-5-3",
+    "n": 4,
+    "m": 5,
+    "k": 3,
+    "source_witness_events": 8402820,
+    "union_repair_failures": 0,
+    "first_failure": null
+  }
+]

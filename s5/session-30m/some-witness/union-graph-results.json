@@ -1,0 +1,68 @@
+[
+  {
+    "graph": "targeted-7",
+    "n": 8,
+    "m": 6,
+    "k": 4,
+    "profiles": 500,
+    "events": 6200,
+    "source_witness_events": 15342,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "graph": "targeted-23",
+    "n": 8,
+    "m": 6,
+    "k": 4,
+    "profiles": 500,
+    "events": 6184,
+    "source_witness_events": 15110,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "graph": "targeted-41",
+    "n": 8,
+    "m": 6,
+    "k": 4,
+    "profiles": 500,
+    "events": 6294,
+    "source_witness_events": 15350,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "graph": "targeted-1500",
+    "n": 8,
+    "m": 6,
+    "k": 4,
+    "profiles": 1500,
+    "events": 23670,
+    "source_witness_events": 55548,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "graph": "targeted-m7",
+    "n": 8,
+    "m": 7,
+    "k": 4,
+    "profiles": 500,
+    "events": 5536,
+    "source_witness_events": 17333,
+    "union_repair_failures": 0,
+    "first_failure": null
+  },
+  {
+    "graph": "bfs-7",
+    "n": 8,
+    "m": 6,
+    "k": 4,
+    "profiles": 500,
+    "events": 2842,
+    "source_witness_events": 6009,
+    "union_repair_failures": 0,
+    "first_failure": null
+  }
+]

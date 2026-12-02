@@ -1,0 +1,12 @@
+{
+  "method": "exhaustive",
+  "n": 3,
+  "m": 3,
+  "k": 2,
+  "scope": "eight-profile diamond x chain, labelled background, all book events",
+  "status": "compatible_all",
+  "cases": 3456,
+  "wall_seconds": 0.9859443200002715,
+  "expected": 3456,
+  "witness": null
+}

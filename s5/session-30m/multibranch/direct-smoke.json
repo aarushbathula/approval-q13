@@ -1,0 +1,14 @@
+{
+  "method": "direct-symbolic",
+  "n": 4,
+  "m": 4,
+  "k": 2,
+  "scope": "two-voter square; some-every; same target; |X union Y|>k; all JR and book events",
+  "status": "condition_unsat",
+  "cases": 0,
+  "wall_seconds": 0.09188108999978795,
+  "time_limit_seconds": 20.0,
+  "limit": 5,
+  "samples": [],
+  "witness": null
+}

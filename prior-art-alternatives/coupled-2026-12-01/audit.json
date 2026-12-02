@@ -1,0 +1,11 @@
+{
+  "certificate_files": 22,
+  "distinct_labelled_profiles": 18,
+  "committee_records": 1221,
+  "distinct_profile_committee_pairs": 1116,
+  "price_witnesses": 58,
+  "farkas_witnesses": 1163,
+  "po_committees": 1187,
+  "joint_committees": 57,
+  "mutants_rejected": 4
+}

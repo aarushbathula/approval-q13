@@ -1,0 +1,9 @@
+{
+  "tiny_square_comparisons": 648,
+  "tiny_positive": {
+    "some-every": 0,
+    "both-every": 0
+  },
+  "planted_artificial_both_every_sat_and_full_unsat": true,
+  "real_some_every_sat": true
+}

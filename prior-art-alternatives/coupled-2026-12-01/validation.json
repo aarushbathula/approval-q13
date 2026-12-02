@@ -1,0 +1,10 @@
+{
+  "report_links_checked": [
+    "prior-art-alternatives/ATTEMPT.md",
+    "prior-art-alternatives/coupled-2026-12-01/REPORT.md"
+  ],
+  "all_local_targets_exist": true,
+  "historical_manifest_entries_unchanged": 38,
+  "old_report_via_snapshot": true,
+  "python": "3.9.6"
+}

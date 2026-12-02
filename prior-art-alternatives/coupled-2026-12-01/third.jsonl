@@ -1,0 +1,17 @@
+{"file": "third_closed_cycle_12_4_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 26]}
+{"name": "third_closed_cycle_12_4_4_k3", "n": 55, "m": 9, "k": 3, "po": 84, "committees": 84, "both": [11, 19, 25, 26]}
+{"file": "third_closed_cycle_12_4_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 58, 139]}
+{"name": "third_closed_cycle_12_4_4_k4", "n": 55, "m": 9, "k": 4, "po": 126, "committees": 126, "both": [27, 43, 139, 58]}
+{"file": "third_closed_cycle_4_12_4_k3.json", "committees_certified": 84, "po_priceable": [25, 41, 49, 56]}
+{"name": "third_closed_cycle_4_12_4_k3", "n": 55, "m": 9, "k": 3, "po": 84, "committees": 84, "both": [25, 41, 49, 56]}
+{"file": "third_closed_cycle_4_12_4_k4.json", "committees_certified": 126, "po_priceable": [51, 57, 169, 177]}
+{"name": "third_closed_cycle_4_12_4_k4", "n": 55, "m": 9, "k": 4, "po": 126, "committees": 126, "both": [51, 57, 169, 177]}
+{"file": "third_fork_12_4_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 26]}
+{"name": "third_fork_12_4_4_k3", "n": 55, "m": 9, "k": 3, "po": 84, "committees": 84, "both": [11, 19, 25, 26]}
+{"file": "third_fork_12_4_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 58, 139]}
+{"name": "third_fork_12_4_4_k4", "n": 55, "m": 9, "k": 4, "po": 124, "committees": 126, "both": [27, 43, 139, 58]}
+{"file": "third_fork_4_12_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 35, 49, 50, 56]}
+{"name": "third_fork_4_12_4_k3", "n": 55, "m": 9, "k": 3, "po": 84, "committees": 84, "both": [11, 19, 35, 25, 49, 50, 56]}
+{"file": "third_fork_4_12_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 51, 57, 58, 177]}
+{"name": "third_fork_4_12_4_k4", "n": 55, "m": 9, "k": 4, "po": 124, "committees": 126, "both": [27, 43, 51, 57, 177, 58]}
+{"profiles": 8, "committees": 840, "seconds": 4.77026725}

@@ -1,0 +1,5 @@
+{"name": "adaptive_share_a_d_k3", "universal_rays_verified": 119}
+{"name": "adaptive_share_d_a_k3", "universal_rays_verified": 113}
+{"name": "adaptive_shared_rows_k4", "universal_rays_verified": 53}
+{"name": "adaptive_cycle_a_d_k3", "universal_rays_verified": 64}
+{"total_universal_rays_verified": 349}

@@ -1,0 +1,4 @@
+{"name": "dominance_trap_13", "committees": 6, "priceable": 3, "po": 5, "both": [9, 10]}
+{"name": "bgp_example_D1", "committees": 6, "priceable": 3, "po": 3, "both": [3, 5]}
+{"name": "book_A9_control", "committees": 6, "priceable": 5, "po": 5, "both": [5, 6, 10, 12]}
+{"name": "cycle7_incumbent", "committees": 35, "both": [13, 14, 44]}

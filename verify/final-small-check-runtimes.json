@@ -1,0 +1,25 @@
+[
+  {
+    "command": [
+      "python3",
+      "verify/bd.py"
+    ],
+    "returncode": 0,
+    "seconds": 0.12983720899999998
+  },
+  {
+    "command": [
+      "verify/nonvacuity"
+    ],
+    "returncode": 0,
+    "seconds": 0.01639625
+  },
+  {
+    "command": [
+      "python3",
+      "verify/nonvacuity.py"
+    ],
+    "returncode": 0,
+    "seconds": 0.061834375000000025
+  }
+]

@@ -1,0 +1,824 @@
+{
+  "records": [
+    {
+      "branch_extra": 8,
+      "second_addition": 2,
+      "sat": true,
+      "every_deletions": 16,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 4,
+      "sat": true,
+      "every_deletions": 15,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 6,
+      "sat": true,
+      "every_deletions": 17,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 8,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 10,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 12,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 14,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 16,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 18,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 20,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 22,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 24,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 26,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 28,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 30,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 32,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 34,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 36,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 38,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 40,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 42,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 44,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 46,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 48,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 50,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 52,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 54,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 56,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 58,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 8,
+      "second_addition": 60,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 2,
+      "sat": true,
+      "every_deletions": 16,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 4,
+      "sat": true,
+      "every_deletions": 15,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 6,
+      "sat": true,
+      "every_deletions": 17,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 8,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 10,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 12,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 14,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 16,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 18,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 20,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 22,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 24,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 26,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 28,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 30,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 32,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 34,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 36,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 38,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 40,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 42,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 44,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 46,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 48,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 50,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 52,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 54,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 56,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 58,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 16,
+      "second_addition": 60,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 2,
+      "sat": true,
+      "every_deletions": 16,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 4,
+      "sat": true,
+      "every_deletions": 15,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 6,
+      "sat": true,
+      "every_deletions": 17,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 8,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 10,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 12,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 14,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 16,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 18,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 20,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 22,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 24,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 26,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 28,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 30,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 32,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 34,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 36,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 38,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 40,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 42,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 44,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 46,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 48,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 50,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 52,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 54,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 56,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": true
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 58,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    },
+    {
+      "branch_extra": 32,
+      "second_addition": 60,
+      "sat": true,
+      "every_deletions": 4,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_some": false
+    }
+  ],
+  "diagnostics": [
+    "graphs=90",
+    "expected=90",
+    "sat=90",
+    "graphs_every_deletions=90",
+    "graphs_some_violations=0",
+    "graphs_full_some_deletions=0",
+    "graphs_competing_some=42"
+  ],
+  "witness": null
+}

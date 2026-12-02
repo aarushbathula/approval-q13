@@ -1,0 +1,12 @@
+best t=5 J=9 R=9 forced=1 profile= {a} {b} {d} {d} {cde} {af} {acf} {cdf}
+best t=6 J=8 R=8 forced=1 profile= {a} {ab} {d} {d} {cde} {af} {acf} {cdf}
+best t=23 J=6 R=6 forced=2 profile= {a} {a} {ab} {d} {d} {acde} {bcf} {bcdf}
+best t=32 J=10 R=6 forced=2 profile= {a} {a} {d} {ad} {ade} {abf} {abcf} {bcdf}
+best t=35 J=14 R=6 forced=2 profile= {a} {d} {ad} {ad} {ade} {abf} {abcf} {bcdf}
+best t=78 J=13 R=5 forced=2 profile= {} {c} {d} {cd} {cd} {be} {be} {acdef}
+best t=99 J=6 R=3 forced=3 profile= {b} {b} {c} {c} {cd} {be} {bce} {acdef}
+best t=153 J=6 R=1 forced=4 profile= {a} {a} {b} {c} {c} {bc} {e} {ce}
+best t=157 J=9 R=1 forced=4 profile= {a} {b} {c} {c} {bc} {e} {ae} {ce}
+best t=166 J=10 R=1 forced=4 profile= {b} {c} {c} {ac} {bc} {e} {abe} {ce}
+SUMMARY n=8 m=6 k=4 book=1 depth=2 seed=103 checked=33234 narrowed=9118 bestJ=10 bestR=1 calls=28545702
+BEST {b} {c} {c} {ac} {bc} {e} {abe} {ce}

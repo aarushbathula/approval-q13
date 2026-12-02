@@ -1,0 +1,7 @@
+{
+  "sat": true,
+  "clauses": 1324,
+  "explicit_events": 183,
+  "assumption_checks": 375,
+  "input": "s5/conflict/smoke.json"
+}

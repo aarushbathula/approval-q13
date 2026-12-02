@@ -1,0 +1,11 @@
+{
+  "cases": 81,
+  "sat_cases": 52,
+  "assumption_checks": 416,
+  "interaction_every_nonempty": true,
+  "interaction_some_violations": 1,
+  "interaction_some_deletions": 1,
+  "interaction_every_deletions": 0,
+  "every_only_control": true,
+  "unsat_control": true
+}

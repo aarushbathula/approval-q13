@@ -1,0 +1,27 @@
+{"file": "adaptive_cycle_a_d_r0_k3.json", "committees_certified": 20, "po_priceable": [11]}
+{"file": "adaptive_cycle_a_d_r1_k3.json", "committees_certified": 20, "po_priceable": [11]}
+{"file": "adaptive_share_a_d_r0_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"file": "adaptive_share_a_d_r1_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"file": "adaptive_share_d_a_r0_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"file": "adaptive_share_d_a_r1_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"file": "adaptive_shared_rows_r0_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"file": "adaptive_shared_rows_r1_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"file": "retained_crossed_rows_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"file": "retained_cycle_a_d_k4.json", "committees_certified": 15, "po_priceable": [27, 29, 43, 45]}
+{"file": "retained_disjoint_k3.json", "committees_certified": 56, "po_priceable": [146, 152, 162, 168]}
+{"file": "retained_share_a_d_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"file": "retained_share_d_a_k3.json", "committees_certified": 35, "po_priceable": [88]}
+{"file": "retained_shared_rows_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"file": "third_closed_cycle_12_4_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 26]}
+{"file": "third_closed_cycle_12_4_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 58, 139]}
+{"file": "third_closed_cycle_4_12_4_k3.json", "committees_certified": 84, "po_priceable": [25, 41, 49, 56]}
+{"file": "third_closed_cycle_4_12_4_k4.json", "committees_certified": 126, "po_priceable": [51, 57, 169, 177]}
+{"file": "third_fork_12_4_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 26]}
+{"file": "third_fork_12_4_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 58, 139]}
+{"file": "third_fork_4_12_4_k3.json", "committees_certified": 84, "po_priceable": [11, 19, 25, 35, 49, 50, 56]}
+{"file": "third_fork_4_12_4_k4.json", "committees_certified": 126, "po_priceable": [27, 43, 51, 57, 58, 177]}
+{"mutant": "missing_committee", "rejected": true}
+{"mutant": "zero_price", "rejected": true}
+{"mutant": "zero_farkas", "rejected": true}
+{"mutant": "missing_dominator", "rejected": true}
+{"certificate_files": 22, "distinct_labelled_profiles": 18, "committee_records": 1221, "distinct_profile_committee_pairs": 1116, "price_witnesses": 58, "farkas_witnesses": 1163, "po_committees": 1187, "joint_committees": 57, "mutants_rejected": 4}

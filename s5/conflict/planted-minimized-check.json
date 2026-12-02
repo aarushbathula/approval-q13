@@ -1,0 +1,7 @@
+{
+  "sat": false,
+  "clauses": 5,
+  "explicit_events": 1,
+  "assumption_checks": 0,
+  "input": "s5/conflict/planted-minimized.json"
+}

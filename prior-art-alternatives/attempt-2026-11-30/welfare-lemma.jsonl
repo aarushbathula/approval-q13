@@ -1,0 +1,13 @@
+{"skeleton": "BGP", "nonpo_w": 6, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "BGP", "nonpo_w": 10, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "trap", "nonpo_w": 3, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid2_overlap1", "nonpo_w": 3, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid2_overlap2", "nonpo_w": 3, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid3_overlap1", "nonpo_w": 7, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid3_overlap2", "nonpo_w": 7, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid_anchor_k3", "nonpo_w": 7, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"}
+{"skeleton": "grid_anchor_k4", "nonpo_w": 71, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)"}
+{"skeleton": "linked_forks", "nonpo_w": 35, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "linked_forks", "nonpo_w": 37, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"skeleton": "linked_forks_k4", "nonpo_w": 39, "status": 2, "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is At lower/fixed bound)"}
+{"attempts": 12, "seconds": 12.510275792, "lemma_counterexample_found": false}

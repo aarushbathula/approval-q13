@@ -1,0 +1,13 @@
+{
+  "method": "persistent-symbolic",
+  "n": 8,
+  "m": 6,
+  "k": 4,
+  "scope": "two-voter square; all JR/book EVERY; selected SOME witness survives",
+  "status": "condition_unsat",
+  "cases": 0,
+  "wall_seconds": 191.60532347800017,
+  "time_limit_seconds": 240.0,
+  "example": null,
+  "witness": null
+}

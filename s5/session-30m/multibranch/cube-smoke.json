@@ -1,0 +1,20 @@
+{
+  "method": "symbolic-cegis",
+  "n": 3,
+  "m": 2,
+  "k": 1,
+  "scope": "cube3; labelled background; all JR committees and book events",
+  "status": "compatible_all",
+  "cases": 17,
+  "wall_seconds": 0.09411539899974741,
+  "diagnostics": {
+    "graphs_every_deletions": 0,
+    "graphs_every_some_violations": 0,
+    "graphs_full_some_deletions": 0,
+    "graphs_competing_same_target": 13,
+    "targets_competing_same_target": 21
+  },
+  "witness": null,
+  "time_limit_seconds": 20.0,
+  "iteration_limit": 10000
+}

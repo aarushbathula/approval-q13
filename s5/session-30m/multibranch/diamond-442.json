@@ -1,0 +1,149 @@
+{
+  "method": "symbolic-cegis",
+  "n": 4,
+  "m": 4,
+  "k": 2,
+  "scope": "diamond2; labelled background; all JR committees and book events",
+  "status": "time_limit",
+  "cases": 2929,
+  "wall_seconds": 120.00825438999982,
+  "diagnostics": {
+    "graphs_every_deletions": 1252,
+    "graphs_every_some_violations": 0,
+    "graphs_full_some_deletions": 0,
+    "graphs_competing_same_target": 2786,
+    "targets_competing_same_target": 15216
+  },
+  "competing_example": {
+    "profiles": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        12,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        15,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        12,
+        0,
+        0
+      ],
+      [
+        12,
+        3,
+        0,
+        0
+      ],
+      [
+        12,
+        15,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        15,
+        12,
+        0,
+        0
+      ],
+      [
+        15,
+        3,
+        0,
+        0
+      ],
+      [
+        15,
+        15,
+        0,
+        0
+      ]
+    ],
+    "source_a": 1,
+    "source_b": 2,
+    "target": 3,
+    "support_a": 3,
+    "support_b": 12,
+    "source_a_winners": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "source_b_winners": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ],
+    "target_winners": [
+      3,
+      5,
+      6,
+      9,
+      10,
+      12
+    ]
+  },
+  "witness": null,
+  "time_limit_seconds": 120.0,
+  "iteration_limit": 10000
+}

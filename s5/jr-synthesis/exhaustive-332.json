@@ -1,0 +1,12 @@
+{
+  "method": "exhaustive",
+  "n": 3,
+  "m": 3,
+  "k": 2,
+  "scope": "strict square, labelled backgrounds, all events and committees",
+  "status": "compatible_all",
+  "cases": 2592,
+  "wall_seconds": 0.1935679190000883,
+  "obstructions": 0,
+  "expected": 2592
+}

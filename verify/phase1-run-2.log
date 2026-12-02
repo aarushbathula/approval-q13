@@ -1,0 +1,37 @@
+{'command': ['fixpoint', '3', '3', '2', 'ordered'], 'log': 'A-3-3-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.23778154199999998}
+{'command': ['fixpoint', '2', '3', '2', 'ordered'], 'log': 'A-2-3-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.23771283400000004}
+{'command': ['fixpoint', '3', '3', '2', 'multi'], 'log': 'A-3-3-2-multi.jsonl', 'returncode': 0, 'seconds': 0.246295667}
+{'command': ['fixpoint', '2', '3', '2', 'multi'], 'log': 'A-2-3-2-multi.jsonl', 'returncode': 0, 'seconds': 0.2469945}
+{'command': ['fixpoint', '4', '3', '2', 'ordered'], 'log': 'A-4-3-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.012661208000000035}
+{'command': ['fixpoint', '4', '3', '2', 'multi'], 'log': 'A-4-3-2-multi.jsonl', 'returncode': 0, 'seconds': 0.017565459000000005}
+{'command': ['fixpoint', '3', '4', '2', 'multi'], 'log': 'A-3-4-2-multi.jsonl', 'returncode': 0, 'seconds': 0.01935008399999999}
+{'command': ['fixpoint', '3', '4', '2', 'ordered'], 'log': 'A-3-4-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.021197416999999996}
+{'command': ['fixpoint', '6', '3', '2', 'multi'], 'log': 'A-6-3-2-multi.jsonl', 'returncode': 0, 'seconds': 0.037984666}
+{'command': ['fixpoint', '4', '4', '2', 'multi'], 'log': 'A-4-4-2-multi.jsonl', 'returncode': 0, 'seconds': 0.07490112500000001}
+{'command': ['fixpoint', '4', '4', '2', 'ordered'], 'log': 'A-4-4-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.12619550000000002}
+{'command': ['fixpoint', '5', '4', '2', 'multi'], 'log': 'A-5-4-2-multi.jsonl', 'returncode': 0, 'seconds': 0.177200792}
+{'command': ['fixpoint', '6', '3', '2', 'ordered'], 'log': 'A-6-3-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.28668783299999995}
+{'command': ['fixpoint', '3', '4', '3', 'multi'], 'log': 'A-3-4-3-multi.jsonl', 'returncode': 0, 'seconds': 0.022321125000000053}
+{'command': ['fixpoint', '3', '4', '3', 'ordered'], 'log': 'A-3-4-3-ordered.jsonl', 'returncode': 0, 'seconds': 0.01051241699999994}
+{'command': ['fixpoint', '4', '4', '3', 'multi'], 'log': 'A-4-4-3-multi.jsonl', 'returncode': 0, 'seconds': 0.07648458399999991}
+{'command': ['fixpoint', '4', '4', '3', 'ordered'], 'log': 'A-4-4-3-ordered.jsonl', 'returncode': 0, 'seconds': 0.12486641700000001}
+{'command': ['fixpoint', '5', '4', '2', 'ordered'], 'log': 'A-5-4-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.9865534579999999}
+{'command': ['fixpoint', '6', '4', '2', 'multi'], 'log': 'A-6-4-2-multi.jsonl', 'returncode': 0, 'seconds': 0.9456678330000001}
+{'command': ['fixpoint', '3', '5', '2', 'multi'], 'log': 'A-3-5-2-multi.jsonl', 'returncode': 0, 'seconds': 0.0769243340000001}
+{'command': ['fixpoint', '3', '5', '2', 'ordered'], 'log': 'A-3-5-2-ordered.jsonl', 'returncode': 0, 'seconds': 0.07675862500000008}
+{'command': ['fixpoint', '6', '4', '3', 'multi'], 'log': 'A-6-4-3-multi.jsonl', 'returncode': 0, 'seconds': 1.1916339999999999}
+{'command': ['fixpoint', '4', '5', '2', 'multi'], 'log': 'A-4-5-2-multi.jsonl', 'returncode': 0, 'seconds': 1.070710875}
+{'command': ['fixpoint', '3', '5', '3', 'multi'], 'log': 'A-3-5-3-multi.jsonl', 'returncode': 0, 'seconds': 0.3212156250000002}
+{'command': ['fixpoint', '3', '5', '3', 'ordered'], 'log': 'A-3-5-3-ordered.jsonl', 'returncode': 0, 'seconds': 0.1274613330000003}
+{'command': ['fixpoint', '4', '5', '2', 'ordered'], 'log': 'A-4-5-2-ordered.jsonl', 'returncode': 0, 'seconds': 2.0856081250000003}
+{'command': ['fixpoint', '4', '5', '3', 'multi'], 'log': 'A-4-5-3-multi.jsonl', 'returncode': 0, 'seconds': 1.5181892080000003}
+{'command': ['fixpoint', '4', '5', '3', 'ordered'], 'log': 'A-4-5-3-ordered.jsonl', 'returncode': 0, 'seconds': 2.7197834589999994}
+{'command': ['fixpoint', '4', '5', '4', 'multi'], 'log': 'A-4-5-4-multi.jsonl', 'returncode': 0, 'seconds': 2.23838325}
+{'command': ['price', 'exhaust', '4', '5', '2', '0', '0', 'verify/C-exhaust-certificates.jsonl'], 'log': 'C-exhaust.json', 'returncode': 0, 'seconds': 1.2044631670000001}
+{'command': ['fixpoint', '4', '5', '4', 'ordered'], 'log': 'A-4-5-4-ordered.jsonl', 'returncode': 0, 'seconds': 2.2311697499999994}
+{'command': ['price', 'random', '5', '6', '3', '202611300731', '20000', 'verify/C-5-6-3-certificates.jsonl'], 'log': 'C-5-6-3.json', 'returncode': 0, 'seconds': 2.017231208}
+{'command': ['price', 'random', '6', '6', '3', '202611400734', '20000', 'verify/C-6-6-3-certificates.jsonl'], 'log': 'C-6-6-3.json', 'returncode': 0, 'seconds': 3.23890675}
+{'command': ['price', 'random', '6', '7', '3', '202611500737', '20000', 'verify/C-6-7-3-certificates.jsonl'], 'log': 'C-6-7-3.json', 'returncode': 0, 'seconds': 3.2014893339999997}
+{'command': ['price', 'random', '7', '7', '4', '202611600740', '20000', 'verify/C-7-7-4-certificates.jsonl'], 'log': 'C-7-7-4.json', 'returncode': 0, 'seconds': 5.843461208000001}
+{'command': ['fixpoint', '6', '4', '2', 'ordered'], 'log': 'A-6-4-2-ordered.jsonl', 'returncode': 0, 'seconds': 27.203583000000002}
+{'command': ['fixpoint', '6', '4', '3', 'ordered'], 'log': 'A-6-4-3-ordered.jsonl', 'returncode': 0, 'seconds': 28.200352542}

@@ -1,0 +1,5 @@
+{"mutant": "omitted_committee", "rejected": true}
+{"mutant": "zero_winner_price", "rejected": true}
+{"mutant": "omitted_dominator", "rejected": true}
+{"mutant": "zero_farkas_vector", "rejected": true}
+{"python": "3.9.6", "scipy": "1.13.1", "committees": 53, "price_witnesses": 14, "farkas_witnesses": 39, "pareto_optimal": 48, "jointly_acceptable": 11}

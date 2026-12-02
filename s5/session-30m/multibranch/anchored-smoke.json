@@ -1,0 +1,22 @@
+{
+  "method": "anchored-exhaustive",
+  "n": 8,
+  "m": 6,
+  "k": 4,
+  "scope": "4-voter cube; forced-committee seed; additions to fourth voter",
+  "status": "partial_compatible",
+  "cases": 1,
+  "wall_seconds": 0.029172627999741962,
+  "expected": 30,
+  "records": [
+    {
+      "addition": 2,
+      "sat": true,
+      "every_deletions": 76,
+      "every_some_violations": 0,
+      "full_some_deletions": 0,
+      "competing_targets": 0
+    }
+  ],
+  "witness": null
+}

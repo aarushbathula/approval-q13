@@ -1,0 +1,12 @@
+{
+  "ordered_exhaustive_price_profiles": 759375,
+  "candidate_column_orbit_weight": 759375,
+  "D_printed_cells_match": 24,
+  "original_source_sha256": {
+    "sm.cpp": "87a1a8dbfde837c3b06f4a612bdfdefc1fe0c7838cc0d43e2d44feca78b3d9bd",
+    "hand6.py": "d155cb8ca1ffa38dd7e310cf4419b8d2ddb0ef709fc9412d4bda168a26bb0988",
+    "ef1prop.py": "413726951fb4c73a9b8b5f1ac8e42ecc72823101d674999f538269c42aa8182a",
+    "price.py": "750326dd316c5fda529416655e384a6193d52578e81cbd718fa1fe6174f6d4dc",
+    "sm2.cpp": "e682993d44e557c1ac4891c36039a969a561d71e98d74057751f4ee4839091aa"
+  }
+}

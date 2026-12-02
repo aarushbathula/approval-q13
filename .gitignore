@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+results/
+verify/fixpoint
+verify/price
+verify/nonvacuity
+verify/price-queries
+verify/compare-sm2
+verify/original-sm

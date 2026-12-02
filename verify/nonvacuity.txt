@@ -1,0 +1,9 @@
+JR threshold: handmade violation rejected; deliberately broken implementation accepted and caught
+EJR higher cohesiveness: handmade violation rejected; deliberately broken implementation accepted and caught
+SM some: handmade violation rejected; deliberately broken implementation accepted and caught
+SM every: handmade violation rejected; deliberately broken implementation accepted and caught
+price LP unsupported winner: handmade violation rejected; deliberately broken implementation accepted and caught
+price certificate residual: handmade violation rejected; deliberately broken implementation accepted and caught
+Pareto weak improvement: handmade violation rejected; deliberately broken implementation accepted and caught
+exact simplex infeasible: handmade violation rejected; deliberately broken implementation accepted and caught
+8 negative controls passed; 20000 direct-group/subset cross-checks passed seed=419

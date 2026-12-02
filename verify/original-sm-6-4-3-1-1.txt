@@ -1,0 +1,1 @@
+n=6 m=4 k=3 BOOK JR profiles=54264 iters=2 kills=11952 initially-empty=0 -> compatible

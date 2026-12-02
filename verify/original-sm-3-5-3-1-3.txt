@@ -1,0 +1,1 @@
+n=3 m=5 k=3 BOOK EJR profiles=5984 iters=2 kills=2730 initially-empty=0 -> compatible

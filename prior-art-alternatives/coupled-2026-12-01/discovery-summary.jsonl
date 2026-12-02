@@ -1,0 +1,13 @@
+{"file": "retained_disjoint_k3.json", "committees_certified": 56, "po_priceable": [146, 152, 162, 168]}
+{"retained": "retained_disjoint_k3.json", "n": 39, "m": 8, "k": 3, "committees": 56, "both": [146, 162, 152, 168]}
+{"file": "retained_share_a_d_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"retained": "retained_share_a_d_k3.json", "n": 42, "m": 7, "k": 3, "committees": 35, "both": [11]}
+{"file": "retained_share_d_a_k3.json", "committees_certified": 35, "po_priceable": [88]}
+{"retained": "retained_share_d_a_k3.json", "n": 42, "m": 7, "k": 3, "committees": 35, "both": [88]}
+{"file": "retained_shared_rows_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"retained": "retained_shared_rows_k4.json", "n": 26, "m": 6, "k": 4, "committees": 15, "both": [43]}
+{"file": "retained_crossed_rows_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"retained": "retained_crossed_rows_k4.json", "n": 26, "m": 6, "k": 4, "committees": 15, "both": [43]}
+{"file": "retained_cycle_a_d_k4.json", "committees_certified": 15, "po_priceable": [27, 29, 43, 45]}
+{"retained": "retained_cycle_a_d_k4.json", "n": 26, "m": 6, "k": 4, "committees": 15, "both": [27, 43, 29, 45]}
+{"profiles": 184, "lp_calls": 5316, "seconds": 2.370068708, "minimum_float_joint": 1, "support_sizes": [6, 7, 8]}

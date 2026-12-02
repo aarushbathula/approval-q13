@@ -1,0 +1,129 @@
+{
+  "method": "symbolic-cegis",
+  "n": 6,
+  "m": 5,
+  "k": 3,
+  "scope": "cube3; labelled background; all JR committees and book events",
+  "status": "compatible_all",
+  "cases": 477,
+  "wall_seconds": 28.077964213000087,
+  "diagnostics": {
+    "graphs_every_deletions": 198,
+    "graphs_every_some_violations": 0,
+    "graphs_full_some_deletions": 0,
+    "graphs_competing_same_target": 180,
+    "targets_competing_same_target": 340
+  },
+  "competing_example": {
+    "profiles": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        7,
+        7,
+        0,
+        0,
+        0
+      ]
+    ],
+    "source_a": 1,
+    "source_b": 4,
+    "target": 5,
+    "support_a": 14,
+    "support_b": 7,
+    "source_a_winners": [
+      7,
+      11,
+      13,
+      14,
+      19,
+      21,
+      22,
+      25,
+      26,
+      28
+    ],
+    "source_b_winners": [
+      7,
+      11,
+      13,
+      14,
+      19,
+      21,
+      22,
+      25,
+      26,
+      28
+    ],
+    "target_winners": [
+      7,
+      11,
+      13,
+      14,
+      19,
+      21,
+      22,
+      25,
+      26,
+      28
+    ]
+  },
+  "witness": null,
+  "time_limit_seconds": 120.0,
+  "iteration_limit": 10000
+}

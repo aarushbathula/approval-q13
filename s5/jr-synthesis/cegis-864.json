@@ -1,0 +1,13 @@
+{
+  "method": "cegis",
+  "n": 8,
+  "m": 6,
+  "k": 4,
+  "scope": "strict square, labelled backgrounds, all events and committees",
+  "status": "solver_unknown",
+  "cases": 363,
+  "wall_seconds": 90.002178921,
+  "witness": null,
+  "max_iterations": 10000,
+  "time_limit": 90.0
+}

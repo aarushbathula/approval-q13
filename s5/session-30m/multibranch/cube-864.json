@@ -1,0 +1,160 @@
+{
+  "method": "symbolic-cegis",
+  "n": 8,
+  "m": 6,
+  "k": 4,
+  "scope": "cube3; labelled background; all JR committees and book events",
+  "status": "solver_unknown",
+  "cases": 477,
+  "wall_seconds": 150.00185890500006,
+  "diagnostics": {
+    "graphs_every_deletions": 214,
+    "graphs_every_some_violations": 0,
+    "graphs_full_some_deletions": 0,
+    "graphs_competing_same_target": 112,
+    "targets_competing_same_target": 233
+  },
+  "competing_example": {
+    "profiles": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        58,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        58,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        55,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        55,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        55,
+        58,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        55,
+        58,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "source_a": 1,
+    "source_b": 2,
+    "target": 3,
+    "support_a": 58,
+    "support_b": 35,
+    "source_a_winners": [
+      15,
+      23,
+      27,
+      29,
+      30,
+      39,
+      43,
+      45,
+      46,
+      51,
+      53,
+      54,
+      57,
+      58,
+      60
+    ],
+    "source_b_winners": [
+      15,
+      23,
+      27,
+      29,
+      30,
+      39,
+      43,
+      45,
+      46,
+      51,
+      53,
+      54,
+      57,
+      58,
+      60
+    ],
+    "target_winners": [
+      15,
+      23,
+      27,
+      29,
+      30,
+      39,
+      43,
+      45,
+      46,
+      51,
+      53,
+      54,
+      57,
+      58,
+      60
+    ]
+  },
+  "witness": null,
+  "time_limit_seconds": 150.0,
+  "iteration_limit": 10000
+}

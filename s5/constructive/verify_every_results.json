@@ -1,0 +1,18 @@
+[
+  {
+    "domain": "2-4-2",
+    "labelled_profiles": 256,
+    "literal_events": 3328,
+    "empty_profiles": 0,
+    "some_violations": 0,
+    "every_violations": 0
+  },
+  {
+    "domain": "3-4-3",
+    "labelled_profiles": 4096,
+    "literal_events": 122880,
+    "empty_profiles": 0,
+    "some_violations": 0,
+    "every_violations": 0
+  }
+]

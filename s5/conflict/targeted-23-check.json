@@ -1,0 +1,7 @@
+{
+  "sat": true,
+  "clauses": 59870,
+  "explicit_events": 6184,
+  "assumption_checks": 0,
+  "input": "s5/conflict/targeted-23.json"
+}

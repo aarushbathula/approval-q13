@@ -1,0 +1,56 @@
+{
+  "n": 6,
+  "m": 5,
+  "k": 3,
+  "status": "sat",
+  "seconds": 0.5866280190002726,
+  "time_limit": 90,
+  "witness": {
+    "profiles": [
+      [
+        0,
+        9,
+        18,
+        2,
+        12,
+        16
+      ],
+      [
+        2,
+        8,
+        18,
+        2,
+        12,
+        16
+      ],
+      [
+        2,
+        9,
+        16,
+        2,
+        12,
+        16
+      ],
+      [
+        2,
+        9,
+        18,
+        2,
+        12,
+        16
+      ]
+    ],
+    "source_winner": 7,
+    "support": 2,
+    "target_forced": 18,
+    "target_winners": [
+      19,
+      22,
+      26
+    ],
+    "coverage_repairs": [
+      26
+    ],
+    "union_repairs": []
+  }
+}

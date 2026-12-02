@@ -1,0 +1,122 @@
+[
+  {
+    "family": "some",
+    "k": 3,
+    "quota": 1,
+    "n": 3,
+    "m": 4,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 3,
+    "quota": 1,
+    "n": 3,
+    "m": 4,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  },
+  {
+    "family": "some",
+    "k": 3,
+    "quota": 2,
+    "n": 6,
+    "m": 4,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 3,
+    "quota": 2,
+    "n": 6,
+    "m": 4,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  },
+  {
+    "family": "some",
+    "k": 4,
+    "quota": 1,
+    "n": 4,
+    "m": 5,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 4,
+    "quota": 1,
+    "n": 4,
+    "m": 5,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  },
+  {
+    "family": "some",
+    "k": 4,
+    "quota": 2,
+    "n": 8,
+    "m": 5,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 4,
+    "quota": 2,
+    "n": 8,
+    "m": 5,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  },
+  {
+    "family": "some",
+    "k": 5,
+    "quota": 1,
+    "n": 5,
+    "m": 6,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 5,
+    "quota": 1,
+    "n": 5,
+    "m": 6,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  },
+  {
+    "family": "some",
+    "k": 5,
+    "quota": 2,
+    "n": 10,
+    "m": 6,
+    "group_jr_agrees": true,
+    "some_violation": true,
+    "every_violation": false
+  },
+  {
+    "family": "every",
+    "k": 5,
+    "quota": 2,
+    "n": 10,
+    "m": 6,
+    "group_jr_agrees": true,
+    "some_violation": false,
+    "every_violation": true
+  }
+]

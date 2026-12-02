@@ -1,0 +1,298 @@
+{
+  "controls": {
+    "cases": 81,
+    "sat_cases": 52,
+    "assumption_checks": 416,
+    "interaction_every_nonempty": true,
+    "interaction_some_violations": 1,
+    "interaction_some_deletions": 1,
+    "interaction_every_deletions": 0,
+    "every_only_control": true,
+    "unsat_control": true
+  },
+  "cases": [
+    {
+      "case": "base",
+      "approvals": 11,
+      "profiles": 2048,
+      "events": 22272,
+      "some_deletions": 4,
+      "cascade_every_deletions": 0,
+      "cascade_every_events": 0,
+      "rounds": 2,
+      "affected_profiles": 4,
+      "nonempty": true,
+      "all_event_replay": true,
+      "schedule_agrees": true,
+      "min_output": 4,
+      "source_every": [
+        7,
+        11,
+        13,
+        14,
+        25,
+        26,
+        28,
+        41,
+        42,
+        44,
+        56
+      ],
+      "source_full": [
+        7,
+        11,
+        13,
+        14,
+        25,
+        26,
+        28,
+        41,
+        42,
+        44
+      ],
+      "target_every": [
+        11,
+        14,
+        26,
+        42
+      ],
+      "target_full": [
+        11,
+        14,
+        26,
+        42
+      ],
+      "trace": [
+        {
+          "kind": "some",
+          "iteration": 1,
+          "source": 1980,
+          "target": 2047,
+          "voter": 5,
+          "support": 56,
+          "removed": [
+            56
+          ],
+          "source_before": [
+            7,
+            11,
+            13,
+            14,
+            25,
+            26,
+            28,
+            41,
+            42,
+            44,
+            56
+          ],
+          "target_before": [
+            11,
+            14,
+            26,
+            42
+          ],
+          "source_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "-"
+          ],
+          "target_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "def"
+          ]
+        },
+        {
+          "kind": "some",
+          "iteration": 1,
+          "source": 2034,
+          "target": 2047,
+          "voter": 5,
+          "support": 56,
+          "removed": [
+            56
+          ],
+          "source_before": [
+            7,
+            11,
+            13,
+            14,
+            25,
+            26,
+            28,
+            41,
+            42,
+            44,
+            56
+          ],
+          "target_before": [
+            11,
+            14,
+            26,
+            42
+          ],
+          "source_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "e"
+          ],
+          "target_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "def"
+          ]
+        },
+        {
+          "kind": "some",
+          "iteration": 1,
+          "source": 2035,
+          "target": 2047,
+          "voter": 5,
+          "support": 56,
+          "removed": [
+            56
+          ],
+          "source_before": [
+            7,
+            11,
+            13,
+            14,
+            25,
+            26,
+            28,
+            41,
+            42,
+            44,
+            56
+          ],
+          "target_before": [
+            11,
+            14,
+            26,
+            42
+          ],
+          "source_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "f"
+          ],
+          "target_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "def"
+          ]
+        },
+        {
+          "kind": "some",
+          "iteration": 1,
+          "source": 2046,
+          "target": 2047,
+          "voter": 5,
+          "support": 56,
+          "removed": [
+            56
+          ],
+          "source_before": [
+            7,
+            11,
+            13,
+            14,
+            25,
+            26,
+            28,
+            41,
+            42,
+            44,
+            56
+          ],
+          "target_before": [
+            11,
+            14,
+            26,
+            42
+          ],
+          "source_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "ef"
+          ],
+          "target_profile": [
+            "b",
+            "ad",
+            "bd",
+            "d",
+            "cd",
+            "def"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "v1_add_e",
+      "approvals": 12,
+      "profiles": 4096,
+      "events": 49664,
+      "some_deletions": 4,
+      "cascade_every_deletions": 0,
+      "cascade_every_events": 0,
+      "rounds": 2,
+      "affected_profiles": 4,
+      "nonempty": true,
+      "all_event_replay": true,
+      "schedule_agrees": true,
+      "min_output": 4
+    },
+    {
+      "case": "v4_add_e",
+      "approvals": 12,
+      "profiles": 4096,
+      "events": 49664,
+      "some_deletions": 4,
+      "cascade_every_deletions": 0,
+      "cascade_every_events": 0,
+      "rounds": 2,
+      "affected_profiles": 4,
+      "nonempty": true,
+      "all_event_replay": true,
+      "schedule_agrees": true,
+      "min_output": 1
+    },
+    {
+      "case": "v6_add_c",
+      "approvals": 12,
+      "profiles": 4096,
+      "events": 66560,
+      "some_deletions": 4,
+      "cascade_every_deletions": 0,
+      "cascade_every_events": 0,
+      "rounds": 2,
+      "affected_profiles": 4,
+      "nonempty": true,
+      "all_event_replay": true,
+      "schedule_agrees": true,
+      "min_output": 1
+    }
+  ]
+}

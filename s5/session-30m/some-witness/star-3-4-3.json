@@ -1,0 +1,9 @@
+{
+  "n": 3,
+  "m": 4,
+  "k": 3,
+  "status": "unsat",
+  "seconds": 0.18796249700017142,
+  "time_limit": 45,
+  "witness": null
+}

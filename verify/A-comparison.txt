@@ -1,0 +1,1 @@
+64 cases; every ordered profile compared with its sorted representative; all orbit hashes and weighted deletion counts agree.

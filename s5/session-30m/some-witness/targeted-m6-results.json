@@ -1,0 +1,381 @@
+[
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 76800,
+    "witness": null,
+    "case": 0,
+    "top": [
+      2,
+      41,
+      18,
+      38,
+      14,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 1,
+    "top": [
+      38,
+      9,
+      18,
+      38,
+      12,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 2,
+    "top": [
+      2,
+      9,
+      26,
+      38,
+      12,
+      20
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 3,
+    "top": [
+      2,
+      9,
+      18,
+      11,
+      44,
+      24
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 4,
+    "top": [
+      3,
+      41,
+      18,
+      6,
+      13,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 77824,
+    "witness": null,
+    "case": 5,
+    "top": [
+      2,
+      9,
+      18,
+      6,
+      45,
+      17
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 76800,
+    "witness": null,
+    "case": 6,
+    "top": [
+      2,
+      9,
+      50,
+      22,
+      14,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 7,
+    "top": [
+      18,
+      41,
+      18,
+      6,
+      14,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 80896,
+    "witness": null,
+    "case": 8,
+    "top": [
+      2,
+      9,
+      18,
+      54,
+      14,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 9,
+    "top": [
+      50,
+      9,
+      18,
+      6,
+      14,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 4096,
+    "empty": false,
+    "some_failure": false,
+    "events": 32256,
+    "witness": null,
+    "case": 10,
+    "top": [
+      2,
+      9,
+      22,
+      10,
+      12,
+      48
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 12
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 77824,
+    "witness": null,
+    "case": 11,
+    "top": [
+      18,
+      9,
+      18,
+      6,
+      46,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 12,
+    "top": [
+      34,
+      9,
+      50,
+      22,
+      12,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 77824,
+    "witness": null,
+    "case": 13,
+    "top": [
+      3,
+      45,
+      18,
+      6,
+      12,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 73728,
+    "witness": null,
+    "case": 14,
+    "top": [
+      18,
+      9,
+      18,
+      42,
+      44,
+      16
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": false,
+    "events": 70656,
+    "witness": null,
+    "case": 15,
+    "top": [
+      18,
+      9,
+      18,
+      10,
+      44,
+      24
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  },
+  {
+    "profiles": 8192,
+    "empty": false,
+    "some_failure": true,
+    "events": 62103,
+    "witness": {
+      "source": [
+        2,
+        9,
+        10,
+        8,
+        12,
+        0
+      ],
+      "target": [
+        2,
+        9,
+        10,
+        8,
+        12,
+        56
+      ],
+      "voter": 5,
+      "support": 56,
+      "old_winner": 56,
+      "old_winners": [
+        7,
+        11,
+        13,
+        14,
+        25,
+        26,
+        28,
+        41,
+        42,
+        44,
+        56
+      ],
+      "target_winners": [
+        11,
+        14,
+        26,
+        42
+      ]
+    },
+    "case": 16,
+    "top": [
+      2,
+      9,
+      26,
+      10,
+      12,
+      56
+    ],
+    "n": 6,
+    "m": 6,
+    "k": 3,
+    "approvals": 13
+  }
+]

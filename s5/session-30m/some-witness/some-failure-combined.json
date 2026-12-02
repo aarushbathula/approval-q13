@@ -1,0 +1,8 @@
+{
+  "profiles": 2048,
+  "literal_events": 22272,
+  "combined_rule_exists": true,
+  "source_winner_survives": false,
+  "some_deletions": 4,
+  "every_deletions": 492
+}

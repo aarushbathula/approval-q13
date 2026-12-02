@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 0,
+      "backgrounds": 1,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 1,
+      "backgrounds": 8,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 2,
+      "backgrounds": 36,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 3,
+      "backgrounds": 120,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 4,
+      "backgrounds": 330,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "background_voters": 5,
+      "backgrounds": 792,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 0,
+      "backgrounds": 1,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 1,
+      "backgrounds": 16,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 2,
+      "backgrounds": 136,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 3,
+      "backgrounds": 816,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 4,
+      "backgrounds": 3876,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    },
+    {
+      "m": 4,
+      "k": 2,
+      "background_voters": 5,
+      "backgrounds": 15504,
+      "empty_every": 0,
+      "every_some_gaps": 0,
+      "combined_unsat": 0
+    }
+  ],
+  "witnesses": []
+}

@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "file": "C-5-6-3-certificates.jsonl",
+      "verified": 20000
+    },
+    {
+      "file": "C-6-6-3-certificates.jsonl",
+      "verified": 20000
+    },
+    {
+      "file": "C-6-7-3-certificates.jsonl",
+      "verified": 20000
+    },
+    {
+      "file": "C-7-7-4-certificates.jsonl",
+      "verified": 20000
+    },
+    {
+      "file": "C-exhaust-certificates.jsonl",
+      "verified": 35954
+    }
+  ],
+  "seconds": 25.695543208
+}

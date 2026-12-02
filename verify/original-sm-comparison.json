@@ -1,0 +1,322 @@
+[
+  {
+    "original_log": "original-sm-2-3-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-2-3-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-2-3-2-1-1.txt",
+    "deletions": 12,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-2-3-2-1-3.txt",
+    "deletions": 6,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-3-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-3-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-3-2-1-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-3-2-1-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-2-1-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-2-1-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-3-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-3-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-3-1-1.txt",
+    "deletions": 588,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-4-3-1-3.txt",
+    "deletions": 396,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-2-1-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-2-1-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-3-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-3-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-3-1-1.txt",
+    "deletions": 4740,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-3-5-3-1-3.txt",
+    "deletions": 2730,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-3-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-3-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-3-2-1-1.txt",
+    "deletions": 36,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-3-2-1-3.txt",
+    "deletions": 30,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-2-1-1.txt",
+    "deletions": 144,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-2-1-3.txt",
+    "deletions": 120,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-3-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-3-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-3-1-1.txt",
+    "deletions": 72,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-4-3-1-3.txt",
+    "deletions": 36,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-2-1-1.txt",
+    "deletions": 360,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-2-1-3.txt",
+    "deletions": 300,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-3-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-3-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-3-1-1.txt",
+    "deletions": 360,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-3-1-3.txt",
+    "deletions": 180,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-4-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-4-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-4-1-1.txt",
+    "deletions": 51310,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-4-5-4-1-3.txt",
+    "deletions": 40470,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-5-4-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-5-4-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-5-4-2-1-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-5-4-2-1-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-3-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-3-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-3-2-1-1.txt",
+    "deletions": 72,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-3-2-1-3.txt",
+    "deletions": 66,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-2-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-2-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-2-1-1.txt",
+    "deletions": 288,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-2-1-3.txt",
+    "deletions": 264,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-3-0-1.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-3-0-3.txt",
+    "deletions": 0,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-3-1-1.txt",
+    "deletions": 11952,
+    "match": true
+  },
+  {
+    "original_log": "original-sm-6-4-3-1-3.txt",
+    "deletions": 10320,
+    "match": true
+  }
+]

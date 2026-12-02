@@ -1,0 +1,6 @@
+book=0 depth=0 committees=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef', 'adef'] common=a
+book=0 depth=1 committees=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef'] common=ac
+book=0 depth=2 committees=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef'] common=ac
+book=1 depth=0 committees=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef', 'adef'] common=a
+book=1 depth=1 committees=['abcd', 'abce', 'abcf'] common=abc
+book=1 depth=2 committees=['abcd', 'abce', 'abcf'] common=abc

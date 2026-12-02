@@ -1,0 +1,4 @@
+version=0 identical_profiles=10000 depth=1 mismatches=0 narrowed=0 seed=202611309913 seconds=0.0854934
+version=1 identical_profiles=10000 depth=1 mismatches=0 narrowed=493 seed=202611309913 seconds=0.0835157
+negative_control version=0 base=7 surviving=6 mutant_return_all_JR=caught
+negative_control version=1 base=7 surviving=3 mutant_return_all_JR=caught

@@ -1,0 +1,14 @@
+# Python 3.10 or later.
+#
+# The checking script in the README needs only the standard library:
+#   python audit-checks/hand6.py
+#
+# Other scripts import the packages below. Scripts that import `qualia` need
+# the Qualia runtime, which is not part of this repository.
+numpy
+scipy
+sympy
+tqdm
+psutil
+z3-solver
+python-sat

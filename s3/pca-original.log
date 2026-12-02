@@ -1,0 +1,16 @@
+n=100 sd=0 slope=10 {'FT': 0.92, 'H': 0.93, 'PCAcov': 3.23, 'PCAcor': 2.62, 'CorrAn': 0.8} H-PCAcor -1.69+-0.13 H-CA +0.13+-0.05
+n=100 sd=0 slope=6 {'FT': 1.42, 'H': 1.53, 'PCAcov': 3.13, 'PCAcor': 2.56, 'CorrAn': 1.49} H-PCAcor -1.02+-0.10 H-CA +0.04+-0.08
+n=100 sd=0.6 slope=10 {'FT': 1.49, 'H': 1.29, 'PCAcov': 3.38, 'PCAcor': 2.69, 'CorrAn': 1.25} H-PCAcor -1.40+-0.14 H-CA +0.04+-0.08
+n=100 sd=0.6 slope=6 {'FT': 2.74, 'H': 2.13, 'PCAcov': 3.17, 'PCAcor': 2.6, 'CorrAn': 1.98} H-PCAcor -0.46+-0.15 H-CA +0.16+-0.10
+n=100 sd=1.2 slope=10 {'FT': 2.61, 'H': 2.0, 'PCAcov': 3.45, 'PCAcor': 2.98, 'CorrAn': 1.79} H-PCAcor -0.98+-0.17 H-CA +0.20+-0.09
+n=100 sd=1.2 slope=6 {'FT': 4.04, 'H': 2.99, 'PCAcov': 3.4, 'PCAcor': 2.93, 'CorrAn': 2.85} H-PCAcor +0.06+-0.16 H-CA +0.14+-0.09
+n=100 sd=2 slope=10 {'FT': 3.42, 'H': 3.03, 'PCAcov': 3.73, 'PCAcor': 3.18, 'CorrAn': 2.46} H-PCAcor -0.15+-0.17 H-CA +0.57+-0.12
+n=100 sd=2 slope=6 {'FT': 4.98, 'H': 4.26, 'PCAcov': 4.3, 'PCAcor': 3.63, 'CorrAn': 4.04} H-PCAcor +0.63+-0.20 H-CA +0.22+-0.14
+n=1000 sd=0 slope=10 {'FT': 0.29, 'H': 0.29, 'PCAcov': 2.82, 'PCAcor': 1.94, 'CorrAn': 0.31} H-PCAcor -1.64+-0.11 H-CA -0.01+-0.03
+n=1000 sd=0 slope=6 {'FT': 0.45, 'H': 0.55, 'PCAcov': 2.21, 'PCAcor': 1.34, 'CorrAn': 0.44} H-PCAcor -0.80+-0.09 H-CA +0.11+-0.05
+n=1000 sd=0.6 slope=10 {'FT': 1.36, 'H': 1.02, 'PCAcov': 2.58, 'PCAcor': 1.94, 'CorrAn': 0.85} H-PCAcor -0.92+-0.13 H-CA +0.16+-0.06
+n=1000 sd=0.6 slope=6 {'FT': 2.17, 'H': 1.37, 'PCAcov': 2.31, 'PCAcor': 1.51, 'CorrAn': 1.26} H-PCAcor -0.14+-0.12 H-CA +0.11+-0.06
+n=1000 sd=1.2 slope=10 {'FT': 2.3, 'H': 1.7, 'PCAcov': 2.82, 'PCAcor': 2.15, 'CorrAn': 1.25} H-PCAcor -0.45+-0.17 H-CA +0.44+-0.08
+n=1000 sd=1.2 slope=6 {'FT': 3.27, 'H': 2.0, 'PCAcov': 2.9, 'PCAcor': 1.95, 'CorrAn': 1.81} H-PCAcor +0.04+-0.15 H-CA +0.18+-0.07
+n=1000 sd=2 slope=10 {'FT': 3.25, 'H': 2.73, 'PCAcov': 3.21, 'PCAcor': 2.42, 'CorrAn': 2.06} H-PCAcor +0.31+-0.20 H-CA +0.67+-0.09
+n=1000 sd=2 slope=6 {'FT': 4.64, 'H': 3.49, 'PCAcov': 3.7, 'PCAcor': 2.56, 'CorrAn': 3.06} H-PCAcor +0.93+-0.18 H-CA +0.43+-0.10

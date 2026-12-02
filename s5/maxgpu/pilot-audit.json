@@ -1,0 +1,16 @@
+{
+  "pilot": {
+    "speedup": 1.3886485495151215,
+    "one_sum_rss_gib": 9.663467407226562,
+    "eight_sum_rss_gib": 45.2916374206543,
+    "eight_sum_reserved_gib": 0.1875,
+    "eight_device_used_gib": 4.10107421875
+  },
+  "pilot-large": {
+    "speedup": 2.7994014206639295,
+    "one_sum_rss_gib": 9.689201354980469,
+    "eight_sum_rss_gib": 45.40437316894531,
+    "eight_sum_reserved_gib": 0.37890625,
+    "eight_device_used_gib": 4.29248046875
+  }
+}

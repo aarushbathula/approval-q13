@@ -1,0 +1,6 @@
+{
+  "cube_rule_checks": 6561,
+  "artificial_unsat_control": true,
+  "common_candidate_approval_rule_control": true,
+  "cube_events": 12
+}

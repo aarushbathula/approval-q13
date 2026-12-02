@@ -1,0 +1,17 @@
+{
+  "graphs": 60,
+  "profile_occurrences": 638976,
+  "event_occurrences": 11402240,
+  "deleted_committee_occurrences": 187403,
+  "graphs_with_deletions": 60,
+  "approval_counts": {
+    "12": 12,
+    "13": 24,
+    "14": 24
+  },
+  "heavy_counts": {
+    "4": 55,
+    "5": 5,
+    "6": 0
+  }
+}

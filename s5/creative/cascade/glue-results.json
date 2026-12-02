@@ -1,0 +1,47 @@
+[
+  {
+    "case": "v1_e_v6_c",
+    "approvals": 13,
+    "profiles": 8192,
+    "events": 143360,
+    "heavy_candidates": 4,
+    "every_nonempty": true,
+    "nonempty": true,
+    "all_event_replay": true,
+    "some_deletions": 4,
+    "cascade_every_deletions": 0,
+    "affected_profiles": 4,
+    "rounds": 2,
+    "min_output": 1
+  },
+  {
+    "case": "v4_e_v6_c",
+    "approvals": 13,
+    "profiles": 8192,
+    "events": 143360,
+    "heavy_candidates": 4,
+    "every_nonempty": true,
+    "nonempty": true,
+    "all_event_replay": true,
+    "some_deletions": 8,
+    "cascade_every_deletions": 0,
+    "affected_profiles": 8,
+    "rounds": 2,
+    "min_output": 1
+  },
+  {
+    "case": "v1_e_v4_f",
+    "approvals": 13,
+    "profiles": 8192,
+    "events": 109568,
+    "heavy_candidates": 4,
+    "every_nonempty": true,
+    "nonempty": true,
+    "all_event_replay": true,
+    "some_deletions": 4,
+    "cascade_every_deletions": 0,
+    "affected_profiles": 4,
+    "rounds": 2,
+    "min_output": 1
+  }
+]

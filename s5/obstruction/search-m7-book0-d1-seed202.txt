@@ -1,0 +1,5 @@
+best t=976 J=11 R=10 forced=2 profile= {a} {b} {b} {c} {abc} {ce} {cf} {cg}
+best t=5386 J=12 R=10 forced=2 profile= {a} {b} {b} {c} {abc} {cde} {cf} {cg}
+best t=34757 J=14 R=10 forced=2 profile= {a} {b} {b} {abc} {cd} {ce} {cf} {cg}
+SUMMARY n=8 m=7 k=4 book=0 depth=1 seed=202 checked=415724 narrowed=193 bestJ=14 bestR=10 calls=9754935
+BEST {a} {b} {b} {abc} {cd} {ce} {cf} {cg}

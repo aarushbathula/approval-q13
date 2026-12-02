@@ -1,0 +1,29 @@
+{"file": "adaptive_share_a_d_r0_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"retained": "adaptive_share_a_d_r0_k3.json", "n": 1774, "m": 7, "k": 3, "committees": 35, "both": [11]}
+{"model": "share_a_d", "mapping": [4, 5, 6, 0], "k": 3, "round": 0, "po": 32, "ray_count": 115, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [32, 512, 16, 255], "counts": [32, 32, 512, 576, 32, 255, 287, 16, 16, 16], "both": [11], "numeric_exclusion_objective": 31.0}
+{"file": "adaptive_share_a_d_r1_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"retained": "adaptive_share_a_d_r1_k3.json", "n": 42, "m": 7, "k": 3, "committees": 35, "both": [11]}
+{"model": "share_a_d", "mapping": [4, 5, 6, 0], "k": 3, "round": 1, "po": 32, "ray_count": 119, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [1, 12, 1, 4], "counts": [1, 1, 12, 14, 1, 4, 6, 1, 1, 1], "both": [11], "numeric_exclusion_objective": 31.0}
+{"finished": "adaptive_share_a_d_k3", "primal_calls": 416, "saved_rays": 119}
+{"file": "adaptive_share_d_a_r0_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"retained": "adaptive_share_d_a_r0_k3.json", "n": 141, "m": 7, "k": 3, "committees": 35, "both": [11]}
+{"model": "share_d_a", "mapping": [3, 4, 5, 6], "k": 3, "round": 0, "po": 32, "ray_count": 113, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [3, 48, 2, 10], "counts": [3, 3, 48, 54, 3, 2, 2, 10, 14, 2], "both": [11], "numeric_exclusion_objective": 31.0}
+{"file": "adaptive_share_d_a_r1_k3.json", "committees_certified": 35, "po_priceable": [11]}
+{"retained": "adaptive_share_d_a_r1_k3.json", "n": 141, "m": 7, "k": 3, "committees": 35, "both": [11]}
+{"model": "share_d_a", "mapping": [3, 4, 5, 6], "k": 3, "round": 1, "po": 32, "ray_count": 113, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [3, 48, 2, 10], "counts": [3, 3, 48, 54, 3, 2, 2, 10, 14, 2], "both": [11], "numeric_exclusion_objective": 31.0}
+{"finished": "adaptive_share_d_a_k3", "primal_calls": 416, "saved_rays": 113}
+{"file": "adaptive_shared_rows_r0_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"retained": "adaptive_shared_rows_r0_k4.json", "n": 34, "m": 6, "k": 4, "committees": 15, "both": [43]}
+{"model": "shared_rows", "mapping": [0, 1, 4, 5], "k": 4, "round": 0, "po": 14, "ray_count": 53, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [1, 6, 1, 6], "counts": [1, 1, 6, 8, 1, 1, 1, 6, 8, 1], "both": [43], "numeric_exclusion_objective": 13.0}
+{"file": "adaptive_shared_rows_r1_k4.json", "committees_certified": 15, "po_priceable": [43]}
+{"retained": "adaptive_shared_rows_r1_k4.json", "n": 34, "m": 6, "k": 4, "committees": 15, "both": [43]}
+{"model": "shared_rows", "mapping": [0, 1, 4, 5], "k": 4, "round": 1, "po": 14, "ray_count": 53, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [1, 6, 1, 6], "counts": [1, 1, 6, 8, 1, 1, 1, 6, 8, 1], "both": [43], "numeric_exclusion_objective": 13.0}
+{"finished": "adaptive_shared_rows_k4", "primal_calls": 182, "saved_rays": 53}
+{"file": "adaptive_cycle_a_d_r0_k3.json", "committees_certified": 20, "po_priceable": [11]}
+{"retained": "adaptive_cycle_a_d_r0_k3.json", "n": 82, "m": 6, "k": 3, "committees": 20, "both": [11]}
+{"model": "cycle_a_d", "mapping": [3, 4, 5, 0], "k": 3, "round": 0, "po": 20, "ray_count": 64, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [2, 23, 2, 8], "counts": [2, 2, 31, 27, 2, 12, 2, 2, 2], "both": [11], "numeric_exclusion_objective": 19.0}
+{"file": "adaptive_cycle_a_d_r1_k3.json", "committees_certified": 20, "po_priceable": [11]}
+{"retained": "adaptive_cycle_a_d_r1_k3.json", "n": 82, "m": 6, "k": 3, "committees": 20, "both": [11]}
+{"model": "cycle_a_d", "mapping": [3, 4, 5, 0], "k": 3, "round": 1, "po": 20, "ray_count": 64, "milp_status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "parameters": [2, 23, 2, 8], "counts": [2, 2, 31, 27, 2, 12, 2, 2, 2], "both": [11], "numeric_exclusion_objective": 19.0}
+{"finished": "adaptive_cycle_a_d_k3", "primal_calls": 260, "saved_rays": 64}
+{"total_seconds": 3.0613667500000004}

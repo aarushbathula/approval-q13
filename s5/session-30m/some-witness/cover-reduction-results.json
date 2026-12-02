@@ -1,0 +1,141 @@
+[
+  {
+    "domain": "2-4-2",
+    "n": 2,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 1338,
+    "criterion_mismatches": 0,
+    "simple_cardinality_bound_failures": 0,
+    "first_simple_bound_failure": null
+  },
+  {
+    "domain": "3-4-2",
+    "n": 3,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 20316,
+    "criterion_mismatches": 0,
+    "simple_cardinality_bound_failures": 864,
+    "first_simple_bound_failure": {
+      "source": [
+        0,
+        1,
+        3
+      ],
+      "target": [
+        4,
+        1,
+        3
+      ],
+      "voter": 0,
+      "support": 4,
+      "source_winner": 5,
+      "forced": 0,
+      "core": 4,
+      "uncovered_old_voters": 2,
+      "remaining_seats": 1,
+      "target_winners": [
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "cover_exists": true,
+      "actual": true
+    }
+  },
+  {
+    "domain": "3-4-3",
+    "n": 3,
+    "m": 4,
+    "k": 3,
+    "source_witness_events": 24696,
+    "criterion_mismatches": 0,
+    "simple_cardinality_bound_failures": 0,
+    "first_simple_bound_failure": null
+  },
+  {
+    "domain": "4-4-2",
+    "n": 4,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 111624,
+    "criterion_mismatches": 0,
+    "simple_cardinality_bound_failures": 10896,
+    "first_simple_bound_failure": {
+      "source": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "target": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "voter": 0,
+      "support": 4,
+      "source_winner": 5,
+      "forced": 0,
+      "core": 4,
+      "uncovered_old_voters": 2,
+      "remaining_seats": 1,
+      "target_winners": [
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "cover_exists": true,
+      "actual": true
+    }
+  },
+  {
+    "domain": "4-5-3",
+    "n": 4,
+    "m": 5,
+    "k": 3,
+    "source_witness_events": 8402820,
+    "criterion_mismatches": 0,
+    "simple_cardinality_bound_failures": 352950,
+    "first_simple_bound_failure": {
+      "source": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "target": [
+        12,
+        0,
+        1,
+        3
+      ],
+      "voter": 0,
+      "support": 12,
+      "source_winner": 13,
+      "forced": 0,
+      "core": 12,
+      "uncovered_old_voters": 2,
+      "remaining_seats": 1,
+      "target_winners": [
+        7,
+        11,
+        13,
+        14,
+        19,
+        21,
+        22,
+        25,
+        26
+      ],
+      "cover_exists": true,
+      "actual": true
+    }
+  }
+]

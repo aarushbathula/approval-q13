@@ -1,0 +1,15 @@
+Date: 2026-11-30 (GMT)
+Working directory: lean/
+Command: lean Candidate6.lean
+Toolchain: leanprover/lean4:v4.37.0-rc1
+Observed exit status: 0
+
+'Candidate6.abc_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candidate6.abc_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candidate6.valid_union' does not depend on any axioms
+'Candidate6.symmetrize_valid' does not depend on any axioms
+'Candidate6.symmetrize_invariant' depends on axioms: [propext]
+'Candidate6.deletion_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candidate6.empty_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Candidate6.abc_union' does not depend on any axioms
+'Candidate6.abc_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]

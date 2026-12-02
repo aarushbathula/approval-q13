@@ -1,0 +1,42 @@
+{
+  "n": 1,
+  "m": 2,
+  "k": 1,
+  "profiles": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "survivors": [
+    [
+      1
+    ],
+    []
+  ],
+  "trace": [
+    {
+      "source": 0,
+      "target": 1,
+      "voter": 0,
+      "X": 1,
+      "removed": [
+        2
+      ]
+    }
+  ],
+  "edges": 1,
+  "empty": 1,
+  "deletions": 1,
+  "steps": 1,
+  "artificial_initial": [
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ]
+}

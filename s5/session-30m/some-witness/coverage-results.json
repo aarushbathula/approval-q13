@@ -1,0 +1,200 @@
+[
+  {
+    "domain": "2-4-2",
+    "n": 2,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 1338,
+    "some_failures": 0,
+    "coverage_failures": 0,
+    "greedy_bound_failures": 54,
+    "first_coverage_failure": null,
+    "first_bound_failure": {
+      "profile": [
+        0,
+        0
+      ],
+      "voter": 0,
+      "x": 3,
+      "target": [
+        3,
+        0
+      ],
+      "source_winner": 3,
+      "target_winners": [
+        3,
+        5,
+        6,
+        9,
+        10
+      ],
+      "forced": 0,
+      "source_represented_mask": 0,
+      "union": 3,
+      "unrepresented": 1,
+      "quota": 1
+    }
+  },
+  {
+    "domain": "3-4-2",
+    "n": 3,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 20316,
+    "some_failures": 0,
+    "coverage_failures": 0,
+    "greedy_bound_failures": 300,
+    "first_coverage_failure": null,
+    "first_bound_failure": {
+      "profile": [
+        0,
+        0,
+        0
+      ],
+      "voter": 0,
+      "x": 3,
+      "target": [
+        3,
+        0,
+        0
+      ],
+      "source_winner": 3,
+      "target_winners": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "forced": 0,
+      "source_represented_mask": 0,
+      "union": 3,
+      "unrepresented": 2,
+      "quota": 2
+    }
+  },
+  {
+    "domain": "3-4-3",
+    "n": 3,
+    "m": 4,
+    "k": 3,
+    "source_witness_events": 24696,
+    "some_failures": 0,
+    "coverage_failures": 0,
+    "greedy_bound_failures": 1104,
+    "first_coverage_failure": null,
+    "first_bound_failure": {
+      "profile": [
+        0,
+        0,
+        0
+      ],
+      "voter": 0,
+      "x": 3,
+      "target": [
+        3,
+        0,
+        0
+      ],
+      "source_winner": 7,
+      "target_winners": [
+        7,
+        11,
+        13,
+        14
+      ],
+      "forced": 0,
+      "source_represented_mask": 0,
+      "union": 3,
+      "unrepresented": 2,
+      "quota": 1
+    }
+  },
+  {
+    "domain": "4-4-2",
+    "n": 4,
+    "m": 4,
+    "k": 2,
+    "source_witness_events": 111624,
+    "some_failures": 0,
+    "coverage_failures": 0,
+    "greedy_bound_failures": 3900,
+    "first_coverage_failure": null,
+    "first_bound_failure": {
+      "profile": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voter": 0,
+      "x": 3,
+      "target": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "source_winner": 3,
+      "target_winners": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12
+      ],
+      "forced": 0,
+      "source_represented_mask": 0,
+      "union": 3,
+      "unrepresented": 3,
+      "quota": 2
+    }
+  },
+  {
+    "domain": "4-5-3",
+    "n": 4,
+    "m": 5,
+    "k": 3,
+    "source_witness_events": 8402820,
+    "some_failures": 0,
+    "coverage_failures": 0,
+    "greedy_bound_failures": 37700,
+    "first_coverage_failure": null,
+    "first_bound_failure": {
+      "profile": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "voter": 0,
+      "x": 7,
+      "target": [
+        7,
+        0,
+        0,
+        0
+      ],
+      "source_winner": 7,
+      "target_winners": [
+        7,
+        11,
+        13,
+        14,
+        19,
+        21,
+        22,
+        25,
+        26,
+        28
+      ],
+      "forced": 0,
+      "source_represented_mask": 0,
+      "union": 7,
+      "unrepresented": 3,
+      "quota": 2
+    }
+  }
+]

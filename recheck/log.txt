@@ -1,0 +1,66 @@
+# Mon Nov 30 16:27:55 GMT 2026
+## brute.py
+(2, 3, 2) [('JR', '2019', (0, 0)), ('JR', 'book', (18, 0)), ('EJR', '2019', (0, 0)), ('EJR', 'book', (12, 0))]
+(3, 3, 2) [('JR', '2019', (0, 0)), ('JR', 'book', (0, 0)), ('EJR', '2019', (0, 0)), ('EJR', 'book', (0, 0))]
+(4, 3, 2) [('JR', '2019', (0, 0)), ('JR', 'book', (234, 0)), ('EJR', '2019', (0, 0)), ('EJR', 'book', (228, 0))]
+(3, 4, 2) [('JR', '2019', (0, 0)), ('JR', 'book', (0, 0)), ('EJR', '2019', (0, 0)), ('EJR', 'book', (0, 0))]
+(3, 4, 3) [('JR', '2019', (0, 0)), ('JR', 'book', (2580, 0)), ('EJR', '2019', (0, 0)), ('EJR', 'book', (2052, 0))]
+mutant good 0 [(4008, 0), (4088, 0)]
+mutant good 1 [(4095, 4095), (4095, 4095)]
+## neighbours
+ver 0 profiles 20000 mismatches 0 narrowed 6698
+ver 1 profiles 20000 mismatches 0 narrowed 9154
+## fp
+
+"n":3 "m":4 "k":3 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"JR" "version":"book" "deletions":2580 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"book" "deletions":2052 "empty_profiles":0 
+
+"n":4 "m":3 "k":2 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"JR" "version":"book" "deletions":234 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"book" "deletions":228 "empty_profiles":0 
+
+"n":4 "m":5 "k":4 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"JR" "version":"book" "deletions":906070 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"book" "deletions":792180 "empty_profiles":0 
+## noSOME
+
+"n":3 "m":4 "k":3 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"JR" "version":"book" "deletions":2580 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"book" "deletions":2052 "empty_profiles":0 
+
+"n":4 "m":3 "k":2 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"JR" "version":"book" "deletions":234 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"book" "deletions":228 "empty_profiles":0 
+
+"n":4 "m":5 "k":4 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"JR" "version":"book" "deletions":906070 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"book" "deletions":792180 "empty_profiles":0 
+## noEVERY
+
+"n":3 "m":4 "k":3 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"JR" "version":"book" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":3 "m":4 "k":3 "representation":"EJR" "version":"book" "deletions":0 "empty_profiles":0 
+
+"n":4 "m":3 "k":2 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"JR" "version":"book" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":3 "k":2 "representation":"EJR" "version":"book" "deletions":0 "empty_profiles":0 
+
+"n":4 "m":5 "k":4 "representation":"JR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"JR" "version":"book" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"2019" "deletions":0 "empty_profiles":0 
+"n":4 "m":5 "k":4 "representation":"EJR" "version":"book" "deletions":0 "empty_profiles":0 
+## artificial
+
+"n":3 "m":4 "k":2 "representation":"JR" "version":"2019" "deletions":4008 "empty_profiles":0 
+"n":3 "m":4 "k":2 "representation":"JR" "version":"book" "deletions":4088 "empty_profiles":0 
+"n":3 "m":4 "k":2 "representation":"EJR" "version":"2019" "deletions":4095 "empty_profiles":4095 
+"n":3 "m":4 "k":2 "representation":"EJR" "version":"book" "deletions":4095 "empty_profiles":4095 

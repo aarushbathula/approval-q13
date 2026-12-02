@@ -1,0 +1,11 @@
+{
+  "samples": 100,
+  "initial_source_witnesses": 100,
+  "witnesses_passing_represented_cut": 100,
+  "squares_with_nonempty_every": 100,
+  "squares_every_removed_source_x": 100,
+  "squares_full_sat": 100,
+  "extensions_predecessors_checked": 579,
+  "extensions_nonzero_partial_forcing": 24,
+  "extensions_all_x_forced": 0
+}

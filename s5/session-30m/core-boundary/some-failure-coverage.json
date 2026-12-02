@@ -1,0 +1,31 @@
+{
+  "n": 6,
+  "m": 6,
+  "k": 3,
+  "q": 2,
+  "approvals": 11,
+  "cases_complete": 1,
+  "profiles_checked": 2048,
+  "status": "pass",
+  "wall_seconds": 0.00297946,
+  "top": [],
+  "profile": [],
+  "forced": 0,
+  "core": 0,
+  "unrepresented": 0,
+  "jr_committees": [],
+  "survivors": [],
+  "hall_failures": 0,
+  "hall_profile": [],
+  "hall_top": [],
+  "hall_core": 0,
+  "hall_subset": 0,
+  "top_tested": [
+    2,
+    9,
+    10,
+    8,
+    12,
+    56
+  ]
+}

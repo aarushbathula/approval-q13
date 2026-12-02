@@ -1,0 +1,7 @@
+{
+  "sat": true,
+  "clauses": 23709,
+  "explicit_events": 2842,
+  "assumption_checks": 0,
+  "input": "s5/conflict/bfs-7.json"
+}

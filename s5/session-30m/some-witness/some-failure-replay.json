@@ -1,0 +1,46 @@
+{
+  "profiles": 2048,
+  "literal_events": 22272,
+  "all_nonempty": true,
+  "source_winner_survives": true,
+  "target_support_winners": 0,
+  "source_winners": [
+    7,
+    11,
+    13,
+    14,
+    25,
+    26,
+    28,
+    41,
+    42,
+    44,
+    56
+  ],
+  "target_winners": [
+    11,
+    14,
+    26,
+    42
+  ],
+  "target_forcing_events": [
+    {
+      "source": [
+        2,
+        9,
+        2,
+        8,
+        12,
+        56
+      ],
+      "voter": 2,
+      "support": 10,
+      "source_winners": [
+        11,
+        14,
+        26,
+        42
+      ]
+    }
+  ]
+}

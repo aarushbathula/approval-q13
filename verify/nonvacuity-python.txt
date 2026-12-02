@@ -1,0 +1,3 @@
+EF1: handmade violation rejected; deliberately broken implementation accepted and caught
+PROPf1: handmade violation rejected; deliberately broken implementation accepted and caught
+D claimed zero bound: handmade violation rejected; deliberately broken implementation accepted and caught

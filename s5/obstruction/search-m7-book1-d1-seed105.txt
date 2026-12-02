@@ -1,0 +1,8 @@
+best t=0 J=4 R=4 forced=3 profile= {a} {a} {b} {b} {c} {c} {ce} {cf}
+best t=166 J=10 R=4 forced=3 profile= {a} {a} {c} {c} {d} {cd} {cef} {g}
+best t=176 J=20 R=4 forced=3 profile= {a} {c} {c} {ac} {d} {cd} {cef} {fg}
+best t=2493 J=19 R=3 forced=3 profile= {b} {c} {c} {bc} {d} {cd} {ae} {aef}
+best t=21256 J=10 R=1 forced=4 profile= {a} {a} {b} {c} {c} {bc} {f} {cf}
+best t=45183 J=20 R=1 forced=4 profile= {a} {b} {c} {c} {ac} {bc} {e} {ce}
+SUMMARY n=8 m=7 k=4 book=1 depth=1 seed=105 checked=340442 narrowed=64360 bestJ=20 bestR=1 calls=10736677
+BEST {a} {b} {c} {c} {ac} {bc} {e} {ce}

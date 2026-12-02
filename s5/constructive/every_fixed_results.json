@@ -1,0 +1,176 @@
+[
+  {
+    "n": 2,
+    "m": 4,
+    "k": 2,
+    "profiles": 136,
+    "passes": 2,
+    "deletions": 48,
+    "empty": false,
+    "events_checked": 896,
+    "some_violations": 0,
+    "lost_witnesses": 24,
+    "lost_source_profile": [
+      0,
+      3
+    ],
+    "lost_target_profile": [
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 6
+  },
+  {
+    "n": 3,
+    "m": 4,
+    "k": 3,
+    "profiles": 816,
+    "passes": 2,
+    "deletions": 588,
+    "empty": false,
+    "events_checked": 8704,
+    "some_violations": 0,
+    "lost_witnesses": 456,
+    "lost_source_profile": [
+      0,
+      0,
+      3
+    ],
+    "lost_target_profile": [
+      0,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 14
+  },
+  {
+    "n": 4,
+    "m": 4,
+    "k": 2,
+    "profiles": 3876,
+    "passes": 2,
+    "deletions": 144,
+    "empty": false,
+    "events_checked": 45696,
+    "some_violations": 0,
+    "lost_witnesses": 96,
+    "lost_source_profile": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "lost_target_profile": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 6
+  },
+  {
+    "n": 5,
+    "m": 4,
+    "k": 3,
+    "profiles": 15504,
+    "passes": 2,
+    "deletions": 1032,
+    "empty": false,
+    "events_checked": 248064,
+    "some_violations": 0,
+    "lost_witnesses": 624,
+    "lost_source_profile": [
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    "lost_target_profile": [
+      0,
+      1,
+      2,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 14
+  },
+  {
+    "n": 3,
+    "m": 5,
+    "k": 3,
+    "profiles": 5984,
+    "passes": 2,
+    "deletions": 4740,
+    "empty": false,
+    "events_checked": 105600,
+    "some_violations": 0,
+    "lost_witnesses": 3120,
+    "lost_source_profile": [
+      0,
+      0,
+      3
+    ],
+    "lost_target_profile": [
+      0,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 14
+  },
+  {
+    "n": 4,
+    "m": 5,
+    "k": 3,
+    "profiles": 52360,
+    "passes": 2,
+    "deletions": 360,
+    "empty": false,
+    "events_checked": 1196800,
+    "some_violations": 0,
+    "lost_witnesses": 240,
+    "lost_source_profile": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "lost_target_profile": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 14
+  },
+  {
+    "n": 3,
+    "m": 6,
+    "k": 3,
+    "profiles": 45760,
+    "passes": 2,
+    "deletions": 24660,
+    "empty": false,
+    "events_checked": 1231360,
+    "some_violations": 0,
+    "lost_witnesses": 14400,
+    "lost_source_profile": [
+      0,
+      0,
+      3
+    ],
+    "lost_target_profile": [
+      0,
+      2,
+      3
+    ],
+    "lost_x": 2,
+    "lost_w": 14
+  }
+]

@@ -1,0 +1,38 @@
+n=8, m=6, k=4; A=['a', 'a', 'b', 'b', 'c', 'cd', 'ce', 'cf']; B=['a', 'a', 'abc', 'b', 'c', 'cd', 'ce', 'cf']
+Voter 3 changes {b} to {a,b,c}; threshold 2.
+JR(A)=['abcd', 'abce', 'abcf']; intersection=abc
+JR(B)=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef', 'adef']
+Complete JR classification for A:
+  abcd: JR
+  abce: JR
+  abcf: JR
+  abde: fails via candidate c, uncovered voters [5, 8]
+  abdf: fails via candidate c, uncovered voters [5, 7]
+  abef: fails via candidate c, uncovered voters [5, 6]
+  acde: fails via candidate b, uncovered voters [3, 4]
+  acdf: fails via candidate b, uncovered voters [3, 4]
+  acef: fails via candidate b, uncovered voters [3, 4]
+  adef: fails via candidate b, uncovered voters [3, 4]
+  bcde: fails via candidate a, uncovered voters [1, 2]
+  bcdf: fails via candidate a, uncovered voters [1, 2]
+  bcef: fails via candidate a, uncovered voters [1, 2]
+  bdef: fails via candidate a, uncovered voters [1, 2]
+  cdef: fails via candidate a, uncovered voters [1, 2]
+Complete JR classification for B:
+  abcd: JR
+  abce: JR
+  abcf: JR
+  abde: fails via candidate c, uncovered voters [5, 8]
+  abdf: fails via candidate c, uncovered voters [5, 7]
+  abef: fails via candidate c, uncovered voters [5, 6]
+  acde: JR
+  acdf: JR
+  acef: JR
+  adef: JR
+  bcde: fails via candidate a, uncovered voters [1, 2]
+  bcdf: fails via candidate a, uncovered voters [1, 2]
+  bcef: fails via candidate a, uncovered voters [1, 2]
+  bdef: fails via candidate a, uncovered voters [1, 2]
+  cdef: fails via candidate a, uncovered voters [1, 2]
+2019: support=ac, permitted target winners=['abcd', 'abce', 'abcf', 'acde', 'acdf', 'acef']
+book: support=abc, permitted target winners=['abcd', 'abce', 'abcf']

@@ -1,0 +1,8 @@
+$ test ! -e archive
+exit_status=1
+$ ./venv/bin/python -c "import z3; print(z3.get_version_string())"
+zsh:7: no such file or directory: ./venv/bin/python
+exit_status=127
+$ ./venv/bin/python -c "import cvc5; print(cvc5.__version__)"
+zsh:10: no such file or directory: ./venv/bin/python
+exit_status=127
