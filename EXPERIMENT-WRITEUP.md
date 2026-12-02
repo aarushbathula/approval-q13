@@ -50,7 +50,7 @@ Seven of the nine written-up results are known or derivative; none is confirmed 
 - The problems were chosen because they were plausible targets for the tools. Rates of success or rediscovery here do not transfer to research in general.
 - The AI reviewers are all large language models, so their errors can be correlated. The graph screen's independent checker shares the statement parser with the screen; only the graph calculations are independent. No human mathematician has reviewed any result.
 - Several "already public" facts (the public repos' push dates, other repos) come from reviewer reports in the READMEs and were not re-checked here.
-- Costs come from local session logs and are a floor. Operator time counts only the operator's own messages, not time spent reading or thinking. Sessions that referenced none of the three repo folders were excluded, as were the Codex "project-euler" sessions (about 25 minutes of operator time; 2.1 M input, 0.3 M output and 73 M cache-read tokens). By title, these look like problem selection and the GPT reviewer for graph-refutations, so the true cost of the whole experiment is higher than reported here.
+- Costs come from local session logs and are a floor. Operator time counts only the operator's own messages, not time spent reading or thinking. Sessions that referenced none of the three repo folders were excluded, as were the Codex "project-euler" sessions (about 25 minutes of operator time; 2.1 M input, 0.3 M output and 73 M cache-read tokens). By title, these look like problem selection and the GPT reviewer for graph-refutations, so the true operator time of the whole experiment is higher than reported here. The Codex token and dollar figures from the usage dashboard do include those sessions. Operator time spent inside the Qualia platform is not recorded either: its export shows 2,243 agent requests across 1 Dec 22:45 to 2 Dec 15:00 UTC but not how many operator messages drove them.
 
 ## Costs
 
@@ -63,9 +63,13 @@ Recorded from local Claude Code and Codex session logs, 29 Nov to 2 Dec 2026 (GM
 | Machine time | Far larger and mostly unattended: one Codex session ran from 30 Nov 17:49 to 1 Dec 10:52 on 3 operator messages |
 | Tokens, Claude (13 sessions) | 2.52 M output; 10.6 M cache write; 416 M cache read; 3,324 uncached input |
 | Tokens, Codex (Edgeworth folders) | 2.02 M input (uncached); 0.42 M output; 129 M cache read |
-| API-equivalent cost, Claude | About $93 if every session ran on Sonnet 5.5, about $187 if every session ran on Opus 5.5. Uses list prices in the 3 Nov 2026 model table: Sonnet 5.5 $2 input, $10 output, $0.10 cache read; Opus 5.5 $4, $20, $0.20; cache writes taken as 1.25× input (5-minute TTL; a 1-hour TTL may cost more) |
-| API-equivalent cost, Codex | **[FILL IN]** from OpenAI's price list |
-| Actual marginal cost | **[FILL IN]** (plan fee, if on a flat-rate subscription) |
+| API-equivalent cost, Claude | About $187. All sessions ran on Opus 5.5 at medium or high effort (operator statement). Computed from the token counts above at list prices (Opus 5.5: $4 input, $20 output, $0.20 cache read per million tokens; cache writes taken as 1.25× input, a 5-minute-TTL assumption) |
+| Codex (all usage in the window) | 207.1 M tokens per the usage dashboard, which agrees with the local logs (206.8 M across the three folders). 94 credits, estimated by the vendor at US$3.77 across Codex, Work and ChatGPT, so an upper bound for Codex alone. Used through a university plan: no marginal cost to the operator |
+| Qualia agent (LLM calls) | US$39.84 over 2,646 requests and 341.8 M tokens (98% cached), 1 Dec 22:45 to 2 Dec 15:00 UTC, per the platform's usage export |
+| Qualia compute (GPU) | 25.36 credits, about US$25: 8×A100 for 1 h 05 min and L4 for 22 min (CPU time cost 0), drawn from an included allowance of 79 credits |
+| Total, API-equivalent | About $256: Claude 73%, Qualia LLM 16%, Qualia compute 10%, Codex under 2% |
+| Derived ratios | About $24 per recorded operator hour; about $28 per written-up result (nine written up, none confirmed new) |
+| Actual marginal cost | Codex $0 (university plan); compute from an included allowance; Claude plan fee **[FILL IN]** |
 | Time from "result claimed" to "prior art found", per project | Above: 1 h 41 min (418b), about 46 min (247), within days (graph repo); Edgeworth not yet known |
 | Rough human-only estimate for the same output | **[FILL IN]** (state who estimated it and how) |
 
