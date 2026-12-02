@@ -50,14 +50,22 @@ Seven of the nine written-up results are known or derivative; none is confirmed 
 - The problems were chosen because they were plausible targets for the tools. Rates of success or rediscovery here do not transfer to research in general.
 - The AI reviewers are all large language models, so their errors can be correlated. The graph screen's independent checker shares the statement parser with the screen; only the graph calculations are independent. No human mathematician has reviewed any result.
 - Several "already public" facts (the public repos' push dates, other repos) come from reviewer reports in the READMEs and were not re-checked here.
-- Costs are mostly unrecorded. The Edgeworth log records at least about two hours of agent wall-clock across entries with durations, but start times are missing for others, and tokens and dollars were not metered.
+- Costs come from local session logs and are a floor. Operator time counts only the operator's own messages, not time spent reading or thinking. Sessions that referenced none of the three repo folders were excluded, as were the Codex "project-euler" sessions (about 25 minutes of operator time; 2.1 M input, 0.3 M output and 73 M cache-read tokens). By title, these look like problem selection and the GPT reviewer for graph-refutations, so the true cost of the whole experiment is higher than reported here.
 
-## Costs (to complete)
+## Costs
+
+Recorded from local Claude Code and Codex session logs, 29 Nov to 2 Dec 2026 (GMT).
 
 | Item | Value |
 |---|---|
-| Operator hours, total and per project | **[FILL IN]** |
-| Model usage (tokens or dollars) per project | **[FILL IN]** |
+| Operator interaction time | 10 h 31 min across 217 operator messages, all recorded sessions (operator messages merged into blocks; a gap over 15 minutes starts a new block; a single-message block counts as zero) |
+| By project (overlapping; do not add) | graph-refutations 3 h 26 min; wowii-results 2 h 09 min; Edgeworth 3 h 11 min, plus 1 h 42 min of publication and repository clean-up in a separate session |
+| Machine time | Far larger and mostly unattended: one Codex session ran from 30 Nov 17:49 to 1 Dec 10:52 on 3 operator messages |
+| Tokens, Claude (13 sessions) | 2.52 M output; 10.6 M cache write; 416 M cache read; 3,324 uncached input |
+| Tokens, Codex (Edgeworth folders) | 2.02 M input (uncached); 0.42 M output; 129 M cache read |
+| API-equivalent cost, Claude | About $93 if every session ran on Sonnet 5.5, about $187 if every session ran on Opus 5.5. Uses list prices in the 3 Nov 2026 model table: Sonnet 5.5 $2 input, $10 output, $0.10 cache read; Opus 5.5 $4, $20, $0.20; cache writes taken as 1.25× input (5-minute TTL; a 1-hour TTL may cost more) |
+| API-equivalent cost, Codex | **[FILL IN]** from OpenAI's price list |
+| Actual marginal cost | **[FILL IN]** (plan fee, if on a flat-rate subscription) |
 | Time from "result claimed" to "prior art found", per project | Above: 1 h 41 min (418b), about 46 min (247), within days (graph repo); Edgeworth not yet known |
 | Rough human-only estimate for the same output | **[FILL IN]** (state who estimated it and how) |
 
