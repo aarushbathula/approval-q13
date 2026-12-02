@@ -54,7 +54,7 @@ Seven of the nine written-up results are known or derivative; none is confirmed 
 
 ## Costs
 
-Operator time and Claude tokens come from local Claude Code session logs; Codex tokens from local logs and the vendor dashboard; Qualia figures from its usage export and compute page. 29 Nov to 2 Dec 2026 (GMT).
+Costs are indicative, not reproducible: they vary with caching, model choice, effort and plan, and a rerun would not give the same figures. They support the picture of where the effort went, not the main findings. Two further Claude sessions that look related (one on problem selection, one on the graph-refutations Lean work) were deliberately left out. Operator time and Claude tokens come from local Claude Code session logs; Codex tokens from local logs and the vendor dashboard; Qualia figures from its usage export and compute page. 29 Nov to 2 Dec 2026 (GMT).
 
 | Item | Value |
 |---|---|
