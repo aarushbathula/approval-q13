@@ -1,0 +1,181 @@
+{
+  "name": "deep-016",
+  "workers": 8,
+  "wall_seconds": 131.08819651099986,
+  "graphs": 8,
+  "profiles": 524288,
+  "sum_rss_peak_bytes": 51864698880,
+  "sum_device_peak_reserved_bytes": 8837398528,
+  "sum_device_current_used_bytes": 13039566848,
+  "valid": true,
+  "results": [
+    {
+      "label": "deep-016-000",
+      "top": [
+        7,
+        41,
+        42,
+        8,
+        13,
+        56
+      ],
+      "profiles": 65536,
+      "events": 1548288,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 99.14454123799999,
+      "path": "s5/maxgpu/deep-016-000.json",
+      "gpu_peak_allocated_bytes": 834535936,
+      "gpu_peak_reserved_bytes": 931135488,
+      "gpu_current_used_bytes": 1456406528,
+      "max_rss_kib": 6005396
+    },
+    {
+      "label": "deep-016-001",
+      "top": [
+        2,
+        45,
+        42,
+        45,
+        12,
+        24
+      ],
+      "profiles": 65536,
+      "events": 1875968,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 110.058829693,
+      "path": "s5/maxgpu/deep-016-001.json",
+      "gpu_peak_allocated_bytes": 1008239104,
+      "gpu_peak_reserved_bytes": 1130364928,
+      "gpu_current_used_bytes": 1655635968,
+      "max_rss_kib": 6113768
+    },
+    {
+      "label": "deep-016-002",
+      "top": [
+        2,
+        41,
+        14,
+        10,
+        13,
+        60
+      ],
+      "profiles": 65536,
+      "events": 1712128,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 101.92602420300011,
+      "path": "s5/maxgpu/deep-016-002.json",
+      "gpu_peak_allocated_bytes": 920388096,
+      "gpu_peak_reserved_bytes": 1050673152,
+      "gpu_current_used_bytes": 1575944192,
+      "max_rss_kib": 6050296
+    },
+    {
+      "label": "deep-016-003",
+      "top": [
+        2,
+        9,
+        62,
+        8,
+        15,
+        56
+      ],
+      "profiles": 65536,
+      "events": 2367488,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 118.53481484600002,
+      "path": "s5/maxgpu/deep-016-003.json",
+      "gpu_peak_allocated_bytes": 1272480256,
+      "gpu_peak_reserved_bytes": 1417674752,
+      "gpu_current_used_bytes": 1942945792,
+      "max_rss_kib": 6262496
+    },
+    {
+      "label": "deep-016-004",
+      "top": [
+        6,
+        13,
+        58,
+        8,
+        14,
+        56
+      ],
+      "profiles": 65536,
+      "events": 1712128,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 102.73062142600008,
+      "path": "s5/maxgpu/deep-016-004.json",
+      "gpu_peak_allocated_bytes": 920388096,
+      "gpu_peak_reserved_bytes": 1050673152,
+      "gpu_current_used_bytes": 1575944192,
+      "max_rss_kib": 6051672
+    },
+    {
+      "label": "deep-016-005",
+      "top": [
+        51,
+        9,
+        10,
+        24,
+        13,
+        28
+      ],
+      "profiles": 65536,
+      "events": 1605632,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 89.78899768400004,
+      "path": "s5/maxgpu/deep-016-005.json",
+      "gpu_peak_allocated_bytes": 864813568,
+      "gpu_peak_reserved_bytes": 996147200,
+      "gpu_current_used_bytes": 1521418240,
+      "max_rss_kib": 6015620
+    },
+    {
+      "label": "deep-016-006",
+      "top": [
+        3,
+        41,
+        10,
+        24,
+        14,
+        57
+      ],
+      "profiles": 65536,
+      "events": 1605632,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 98.373886019,
+      "path": "s5/maxgpu/deep-016-006.json",
+      "gpu_peak_allocated_bytes": 864813568,
+      "gpu_peak_reserved_bytes": 996147200,
+      "gpu_current_used_bytes": 1521418240,
+      "max_rss_kib": 6020968
+    },
+    {
+      "label": "deep-016-007",
+      "top": [
+        35,
+        9,
+        26,
+        8,
+        47,
+        24
+      ],
+      "profiles": 65536,
+      "events": 2097152,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 106.25648952999995,
+      "path": "s5/maxgpu/deep-016-007.json",
+      "gpu_peak_allocated_bytes": 1124073984,
+      "gpu_peak_reserved_bytes": 1264582656,
+      "gpu_current_used_bytes": 1789853696,
+      "max_rss_kib": 6163352
+    }
+  ]
+}
