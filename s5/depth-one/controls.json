@@ -1,0 +1,1006 @@
+{
+  "C2": {
+    "attempts": {
+      "2019": 2773,
+      "book": 2125
+    },
+    "nontrivial": {
+      "2019": 1000,
+      "book": 1000
+    },
+    "raw": "control_profiles.jsonl",
+    "seed": 20261130
+  },
+  "changes_after_results": [],
+  "checks": [
+    {
+      "actual": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53,
+        57
+      ],
+      "definition": "2019",
+      "expected": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53,
+        57
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-JR-2019",
+      "passed": true
+    },
+    {
+      "actual": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53
+      ],
+      "definition": "2019",
+      "expected": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-survivors-2019",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "definition": "2019",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-brute-2019",
+      "passed": true
+    },
+    {
+      "actual": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53,
+        57
+      ],
+      "definition": "book",
+      "expected": [
+        15,
+        23,
+        39,
+        29,
+        45,
+        53,
+        57
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-JR-book",
+      "passed": true
+    },
+    {
+      "actual": [
+        15,
+        23,
+        39
+      ],
+      "definition": "book",
+      "expected": [
+        15,
+        23,
+        39
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-survivors-book",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39
+        ]
+      ],
+      "definition": "book",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C1-brute-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 2,
+      "m": 3,
+      "n": "unbounded",
+      "name": "C3-3-2-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 2,
+      "m": 3,
+      "n": "unbounded",
+      "name": "C3-3-2-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 2,
+      "m": 4,
+      "n": "unbounded",
+      "name": "C3-4-2-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 2,
+      "m": 4,
+      "n": "unbounded",
+      "name": "C3-4-2-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 3,
+      "m": 4,
+      "n": "unbounded",
+      "name": "C3-4-3-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 3,
+      "m": 4,
+      "n": "unbounded",
+      "name": "C3-4-3-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 2,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-2-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 2,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-2-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 3,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-3-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 3,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-3-book",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 4,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-4-2019",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 4,
+      "m": 5,
+      "n": "unbounded",
+      "name": "C3-5-4-book",
+      "passed": true
+    },
+    {
+      "actual": "sat",
+      "definition": "2019",
+      "expected": "sat",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-2019-disabled=False",
+      "passed": true
+    },
+    {
+      "actual": "SAT",
+      "definition": "2019",
+      "expected": "SAT",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-cvc5-export-2019-disabled=False",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "2019",
+      "expected": "unsat",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-2019-disabled=True",
+      "passed": true
+    },
+    {
+      "actual": "UNSAT",
+      "definition": "2019",
+      "expected": "UNSAT",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-cvc5-export-2019-disabled=True",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        7
+      ],
+      "definition": "2019",
+      "expected": [
+        7,
+        7
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-2019-use-x",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "definition": "2019",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-2019-use-x",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        6
+      ],
+      "definition": "2019",
+      "expected": [
+        7,
+        6
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-2019-drop-f",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "definition": "2019",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-2019-drop-f",
+      "passed": true
+    },
+    {
+      "actual": [
+        15,
+        15
+      ],
+      "definition": "2019",
+      "expected": [
+        15,
+        15
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-2019-strict",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ],
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ]
+      ],
+      "definition": "2019",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ],
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-2019-strict",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        7
+      ],
+      "definition": "2019",
+      "expected": [
+        7,
+        7
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-2019-drop-disjuncts",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "definition": "2019",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-2019-drop-disjuncts",
+      "passed": true
+    },
+    {
+      "actual": "sat",
+      "definition": "book",
+      "expected": "sat",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-book-disabled=False",
+      "passed": true
+    },
+    {
+      "actual": "SAT",
+      "definition": "book",
+      "expected": "SAT",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-cvc5-export-book-disabled=False",
+      "passed": true
+    },
+    {
+      "actual": "unsat",
+      "definition": "book",
+      "expected": "unsat",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-book-disabled=True",
+      "passed": true
+    },
+    {
+      "actual": "UNSAT",
+      "definition": "book",
+      "expected": "UNSAT",
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C4-cvc5-export-book-disabled=True",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        7
+      ],
+      "definition": "book",
+      "expected": [
+        7,
+        7
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-book-use-x",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "definition": "book",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-book-use-x",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        6
+      ],
+      "definition": "book",
+      "expected": [
+        7,
+        6
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-book-drop-f",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "definition": "book",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-book-drop-f",
+      "passed": true
+    },
+    {
+      "actual": [
+        15,
+        15
+      ],
+      "definition": "book",
+      "expected": [
+        15,
+        15
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-book-strict",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ],
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ]
+      ],
+      "definition": "book",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ],
+        [
+          15,
+          23,
+          39,
+          27,
+          43,
+          51,
+          29,
+          45,
+          53,
+          57,
+          30,
+          46,
+          54,
+          58,
+          60
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-book-strict",
+      "passed": true
+    },
+    {
+      "actual": [
+        7,
+        7
+      ],
+      "definition": "book",
+      "expected": [
+        7,
+        7
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-book-drop-disjuncts",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "definition": "book",
+      "expected": [
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ],
+        [
+          15,
+          23,
+          39,
+          29,
+          45,
+          53,
+          57
+        ]
+      ],
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C5-brute-book-drop-disjuncts",
+      "passed": true
+    },
+    {
+      "actual": 1000,
+      "definition": "2019",
+      "expected": 1000,
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C2-2019",
+      "passed": true
+    },
+    {
+      "actual": 1000,
+      "definition": "book",
+      "expected": 1000,
+      "k": 4,
+      "m": 6,
+      "n": 8,
+      "name": "C2-book",
+      "passed": true
+    }
+  ],
+  "commit": "93131f90a3eaee28af9f94ce47e6c1942e259b7d",
+  "failures": [],
+  "peak_memory_bytes": 81690624,
+  "solver": "Z3",
+  "solver_version": "5.4.1",
+  "source_hashes": {
+    "brute.py": "0cc9bb55d92a7ebf27791e9e74244d18d49b4fbced4680af04db186186b43fae",
+    "cvc5_check.py": "076aaf6862d85ab7e14dfb3ff4eb4ca3fc639f0410df370dc5be0342ec1c1e43",
+    "encoding_b.py": "931e5080c5ff4f25f74e7020b4e5a661d7c5dd8a98b88b86e09678e7096e1619",
+    "engine.py": "4adac65c504318ad9509cc96da3c850d63bc792cbf97ab68130808acb18998b8",
+    "process_guard.py": "5e9e63413c511e49b1044972d137596aa21cd42707511ca00c0f4944504964db",
+    "rerun_controls.py": "145749ce1a622e578d6aee134ea9136ffc902e0dad1f3cb0956f1e7f55ebf9ad",
+    "search.py": "b60db3b03bab8231ee5e2c0c10f4a06f938c674ae7952f5f2faa2f5f9253b4eb",
+    "smtlib_serialize.py": "dd7add7f970ebc2808b8f57987344a1d9b138c3315f9c7da8e3f894e521ee5b9"
+  },
+  "status": "PASS",
+  "wall_seconds": 1562.8121505
+}

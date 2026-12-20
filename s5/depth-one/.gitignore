@@ -1,0 +1,9 @@
+smt2/
+control_smt2/
+attempt1/
+attempt2/
+phases/
+.pycache/
+*.log
+control_profiles.jsonl
+batch_*.json
