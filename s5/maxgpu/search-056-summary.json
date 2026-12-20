@@ -1,0 +1,97 @@
+{
+  "name": "search-056",
+  "workers": 8,
+  "wall_seconds": 33.33304810800007,
+  "graphs": 4,
+  "profiles": 65536,
+  "sum_rss_peak_bytes": 27275902976,
+  "sum_device_peak_reserved_bytes": 836763648,
+  "sum_device_current_used_bytes": 2937585664,
+  "valid": true,
+  "results": [
+    {
+      "label": "search-056-000",
+      "top": [
+        2,
+        9,
+        42,
+        9,
+        12,
+        58
+      ],
+      "profiles": 16384,
+      "events": 333824,
+      "sat": true,
+      "rounds": 5,
+      "seconds": 23.724859653000067,
+      "path": "s5/maxgpu/search-056-000.json",
+      "gpu_peak_allocated_bytes": 182002176,
+      "gpu_peak_reserved_bytes": 218103808,
+      "gpu_current_used_bytes": 743309312,
+      "max_rss_kib": 5491040
+    },
+    {
+      "label": "search-056-001",
+      "top": [
+        19,
+        25,
+        10,
+        8,
+        12,
+        26
+      ],
+      "profiles": 16384,
+      "events": 292864,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 20.798001027000055,
+      "path": "s5/maxgpu/search-056-001.json",
+      "gpu_peak_allocated_bytes": 157835776,
+      "gpu_peak_reserved_bytes": 182452224,
+      "gpu_current_used_bytes": 707657728,
+      "max_rss_kib": 5470652
+    },
+    {
+      "label": "search-056-002",
+      "top": [
+        18,
+        25,
+        10,
+        8,
+        12,
+        60
+      ],
+      "profiles": 16384,
+      "events": 333824,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 23.79733464000003,
+      "path": "s5/maxgpu/search-056-002.json",
+      "gpu_peak_allocated_bytes": 182002176,
+      "gpu_peak_reserved_bytes": 218103808,
+      "gpu_current_used_bytes": 743309312,
+      "max_rss_kib": 5488468
+    },
+    {
+      "label": "search-056-003",
+      "top": [
+        6,
+        9,
+        10,
+        8,
+        46,
+        56
+      ],
+      "profiles": 16384,
+      "events": 333824,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 23.74526622899998,
+      "path": "s5/maxgpu/search-056-003.json",
+      "gpu_peak_allocated_bytes": 182002176,
+      "gpu_peak_reserved_bytes": 218103808,
+      "gpu_current_used_bytes": 743309312,
+      "max_rss_kib": 5491840
+    }
+  ]
+}

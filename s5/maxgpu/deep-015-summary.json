@@ -1,0 +1,34 @@
+{
+  "name": "deep-015",
+  "workers": 1,
+  "wall_seconds": 55.41543101700006,
+  "graphs": 1,
+  "profiles": 32768,
+  "sum_rss_peak_bytes": 10724392960,
+  "sum_device_peak_reserved_bytes": 467664896,
+  "sum_device_current_used_bytes": 992804864,
+  "valid": true,
+  "results": [
+    {
+      "label": "deep-015-000",
+      "top": [
+        10,
+        9,
+        46,
+        8,
+        13,
+        56
+      ],
+      "profiles": 32768,
+      "events": 761856,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 47.63338556399992,
+      "path": "s5/maxgpu/deep-015-000.json",
+      "gpu_peak_allocated_bytes": 409731584,
+      "gpu_peak_reserved_bytes": 467664896,
+      "gpu_current_used_bytes": 992804864,
+      "max_rss_kib": 5674952
+    }
+  ]
+}

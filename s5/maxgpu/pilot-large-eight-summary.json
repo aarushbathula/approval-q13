@@ -1,0 +1,181 @@
+{
+  "name": "pilot-large-eight",
+  "workers": 8,
+  "wall_seconds": 18.513564588999998,
+  "graphs": 8,
+  "profiles": 32768,
+  "sum_rss_peak_bytes": 48752574464,
+  "sum_device_peak_reserved_bytes": 406847488,
+  "sum_device_current_used_bytes": 4609015808,
+  "valid": true,
+  "results": [
+    {
+      "label": "pilot-large-eight-000",
+      "top": [
+        2,
+        11,
+        10,
+        8,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 56320,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 6.392536285999995,
+      "path": "s5/maxgpu/pilot-large-eight-000.json",
+      "gpu_peak_allocated_bytes": 30474752,
+      "gpu_peak_reserved_bytes": 46137344,
+      "gpu_current_used_bytes": 571408384,
+      "max_rss_kib": 5363472
+    },
+    {
+      "label": "pilot-large-eight-001",
+      "top": [
+        2,
+        9,
+        10,
+        9,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 49664,
+      "sat": true,
+      "rounds": 3,
+      "seconds": 6.0888902789999975,
+      "path": "s5/maxgpu/pilot-large-eight-001.json",
+      "gpu_peak_allocated_bytes": 26913280,
+      "gpu_peak_reserved_bytes": 52428800,
+      "gpu_current_used_bytes": 577699840,
+      "max_rss_kib": 5362500
+    },
+    {
+      "label": "pilot-large-eight-002",
+      "top": [
+        2,
+        25,
+        10,
+        8,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 56320,
+      "sat": true,
+      "rounds": 3,
+      "seconds": 6.498458406999987,
+      "path": "s5/maxgpu/pilot-large-eight-002.json",
+      "gpu_peak_allocated_bytes": 30474752,
+      "gpu_peak_reserved_bytes": 46137344,
+      "gpu_current_used_bytes": 571408384,
+      "max_rss_kib": 5364860
+    },
+    {
+      "label": "pilot-large-eight-003",
+      "top": [
+        2,
+        41,
+        10,
+        8,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 56320,
+      "sat": true,
+      "rounds": 3,
+      "seconds": 6.323147114999983,
+      "path": "s5/maxgpu/pilot-large-eight-003.json",
+      "gpu_peak_allocated_bytes": 30474752,
+      "gpu_peak_reserved_bytes": 46137344,
+      "gpu_current_used_bytes": 571408384,
+      "max_rss_kib": 5365764
+    },
+    {
+      "label": "pilot-large-eight-004",
+      "top": [
+        2,
+        9,
+        26,
+        8,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 56320,
+      "sat": true,
+      "rounds": 3,
+      "seconds": 6.537297701,
+      "path": "s5/maxgpu/pilot-large-eight-004.json",
+      "gpu_peak_allocated_bytes": 30474752,
+      "gpu_peak_reserved_bytes": 46137344,
+      "gpu_current_used_bytes": 571408384,
+      "max_rss_kib": 5363420
+    },
+    {
+      "label": "pilot-large-eight-005",
+      "top": [
+        2,
+        9,
+        10,
+        8,
+        12,
+        58
+      ],
+      "profiles": 4096,
+      "events": 66560,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 6.520624608999981,
+      "path": "s5/maxgpu/pilot-large-eight-005.json",
+      "gpu_peak_allocated_bytes": 36708864,
+      "gpu_peak_reserved_bytes": 58720256,
+      "gpu_current_used_bytes": 583991296,
+      "max_rss_kib": 5367448
+    },
+    {
+      "label": "pilot-large-eight-006",
+      "top": [
+        2,
+        9,
+        10,
+        8,
+        12,
+        60
+      ],
+      "profiles": 4096,
+      "events": 66560,
+      "sat": true,
+      "rounds": 3,
+      "seconds": 6.523977307999985,
+      "path": "s5/maxgpu/pilot-large-eight-006.json",
+      "gpu_peak_allocated_bytes": 36708864,
+      "gpu_peak_reserved_bytes": 58720256,
+      "gpu_current_used_bytes": 583991296,
+      "max_rss_kib": 5364860
+    },
+    {
+      "label": "pilot-large-eight-007",
+      "top": [
+        10,
+        9,
+        10,
+        8,
+        12,
+        56
+      ],
+      "profiles": 4096,
+      "events": 49664,
+      "sat": true,
+      "rounds": 4,
+      "seconds": 6.397845564000022,
+      "path": "s5/maxgpu/pilot-large-eight-007.json",
+      "gpu_peak_allocated_bytes": 26913280,
+      "gpu_peak_reserved_bytes": 52428800,
+      "gpu_current_used_bytes": 577699840,
+      "max_rss_kib": 5359472
+    }
+  ]
+}

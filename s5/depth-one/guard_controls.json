@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "native",
+      "expected": "TIMEOUT",
+      "actual": {
+        "pid": 76171,
+        "timeout_seconds": 1,
+        "memory_limit_bytes": 5000000000,
+        "status": "TIMEOUT",
+        "exit_code": -9,
+        "wall_seconds": 1.0050101280212402,
+        "monotonic_seconds": 1.004998083,
+        "peak_memory_bytes": 14974976,
+        "polled_peak_memory_bytes": 14974976
+      },
+      "passed": true
+    },
+    {
+      "name": "memory",
+      "expected": "MEMORY",
+      "actual": {
+        "pid": 76174,
+        "timeout_seconds": 5,
+        "memory_limit_bytes": 67108864,
+        "status": "MEMORY",
+        "exit_code": -9,
+        "wall_seconds": 0.11994099617004395,
+        "monotonic_seconds": 0.11994033299999995,
+        "peak_memory_bytes": 187727872,
+        "polled_peak_memory_bytes": 187727872
+      },
+      "passed": true
+    },
+    {
+      "name": "normal",
+      "expected": "EXITED",
+      "actual": {
+        "pid": 76175,
+        "timeout_seconds": 5,
+        "memory_limit_bytes": 5000000000,
+        "status": "EXITED",
+        "exit_code": 0,
+        "wall_seconds": 0.10960587500000019,
+        "monotonic_seconds": 0.10960625000000013,
+        "peak_memory_bytes": 31834112,
+        "polled_peak_memory_bytes": 14794752
+      },
+      "passed": true
+    }
+  ],
+  "wall_seconds": 1.2372980117797852
+}

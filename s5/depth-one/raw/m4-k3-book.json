@@ -1,0 +1,37 @@
+{
+  "C3": {
+    "n": "unbounded",
+    "sha256": "8313ae8d84b19863825e12d6fc875bae8bae9d0d94893f9f4d7f8b8390f04498",
+    "smt2": "smt2/C3-m4-k3-book.smt2",
+    "solver": "Z3",
+    "status": "UNSAT"
+  },
+  "commit": "bfb6623d1b8e6729771d6af5bc5ca3c3296e0753",
+  "cvc5_A": {
+    "status": "UNSAT",
+    "version": "1.4.2",
+    "wall_seconds": 0.03567383399999996
+  },
+  "cvc5_B": {
+    "status": "UNSAT",
+    "version": "1.4.2",
+    "wall_seconds": 0.025620834000000037
+  },
+  "definition": "book",
+  "finished": true,
+  "k": 3,
+  "label": "Z3 + cvc5 export A + independent encoding B (cvc5)",
+  "m": 4,
+  "machine": "macOS-27.2-arm64-arm-64bit",
+  "mem_gb": 5,
+  "n": "unbounded",
+  "peak_memory_bytes": 75612160,
+  "sha256": "1272b0a0e8bb7e54e35403315bed9bee4e2fd19e3ec4ff77e4d45197165711da",
+  "smt2": "smt2/A-m4-k3-book.smt2",
+  "solver": "Z3",
+  "solver_version": "5.4.1",
+  "started_utc": "2026-11-30T19:09:09Z",
+  "status": "UNSAT",
+  "timeout_seconds": 7200,
+  "wall_seconds": 0.292196083
+}
