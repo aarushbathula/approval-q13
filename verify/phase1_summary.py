@@ -2,7 +2,9 @@ import json
 from pathlib import Path
 r=Path(__file__).resolve().parent
 rows=[]
-for f in sorted(r.glob('A-*-ordered.jsonl')):
+inputs=sorted(r.glob('A-*-ordered.jsonl'))
+if not inputs: raise SystemExit('No A-*-ordered.jsonl inputs; A-comparison.json left unchanged.')
+for f in inputs:
  a=[json.loads(x) for x in f.read_text().splitlines()]
  b=[json.loads(x) for x in f.with_name(f.name.replace('ordered','multi')).read_text().splitlines()]
  assert len(a)==len(b)==4
