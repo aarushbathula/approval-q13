@@ -32,7 +32,8 @@ def main():
             atomic(ROOT/'batch_failure.json',dict(domain=[m,k,d],exit_code=proc.returncode)); return
         result=json.loads(out.read_text())
         print(m,k,d,result['status'],result.get('wall_seconds'),flush=True)
-        subprocess.run([sys.executable,str(ROOT/'make_report.py')],check=True)
+        # history.json is a report input that is not published; a clean clone keeps the stored report.
+        if (ROOT/'history.json').exists(): subprocess.run([sys.executable,str(ROOT/'make_report.py')],check=True)
         if result['status'] in ('SAT','FAILED'): return
     atomic(ROOT/'batch_complete.json',dict(wall_seconds=time.monotonic()-start,prior_seconds=prior))
 
