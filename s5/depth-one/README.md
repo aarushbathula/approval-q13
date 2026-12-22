@@ -28,6 +28,9 @@ query process at a time in `plan.json` order, and enforces a cumulative wall
 budget, charging control wall time as well. Each query also checks the
 one-event control first.
 
+`run_batch.py` rebuilds the report only if `history.json` is present; that file is
+not published, so from this checkout the stored report is kept.
+
 A finished result is skipped on restart. A SAT result or a FAILED control stops
 the batch. UNKNOWN, TIMEOUT, MEMORY, and NOT RUN are inconclusive. UNSAT refers
 only to the full depth-one formula at the stated candidate/committee domain,

@@ -34,7 +34,7 @@ A run in a clean clone wrote over these committed files. No file came out identi
 - `verify/C-7-7-4.json` (written by `verify/run_phase1.py`): **emptied**: the run truncated the file to zero bytes. The committed content was lost in the clone (the real repository was not touched).
 - `verify/C-exhaust.json` (written by `verify/run_phase1.py`): **emptied**: the run truncated the file to zero bytes. The committed content was lost in the clone (the real repository was not touched).
 
-The `C-*.json` files were emptied by `run_phase1.py` in the clone. The script opened each output file for writing before it ran the binary, and the binary was missing, so the file was left empty. The run was made before the script gained its guard, which now exits before any file is opened. The committed versions are the only copies of those numbers, and they are intact in this repository.
+The `C-*.json` files were emptied by `run_phase1.py` in the clone. The script opened each output file for writing before it ran the binary, and the binary was missing, so the file was left empty. The run was made before the script gained its guard, which now exits before any file is opened. The committed versions are the only copies of those numbers, and they are intact in this repository. Likewise, `phase1_summary.py` has since gained a guard that leaves `A-comparison.json` unchanged when there are no inputs.
 
 The other changes are regeneration differences (timings, or results written by a different run). Treat the committed files as the record, not as something the script reproduces exactly.
 
