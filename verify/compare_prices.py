@@ -33,3 +33,4 @@ with (root/'price-mismatches.jsonl').open('w') as mismatch:
   results.append(result);print(json.dumps(result),flush=True);total+=checks;infeasible+=neg
 proc.stdin.close();assert proc.wait()==0
 print(json.dumps({'total_checks':total,'exact_infeasible':infeasible,'seconds':time.monotonic()-start,'results':results}),flush=True)
+if any(x['mismatches'] for x in results): sys.exit(1)

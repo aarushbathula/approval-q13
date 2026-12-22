@@ -23,3 +23,4 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
   futures=[pool.submit(run,*j) for j in jobs]
   for f in concurrent.futures.as_completed(futures):print(f.result(),flush=True)
+ if any(f.result().get('returncode')!=0 for f in futures):sys.exit(1)
