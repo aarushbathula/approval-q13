@@ -33,7 +33,7 @@ Justified representation and support monotonicity are both basic demands. The pr
 
 The [finite-deletion argument](proofs/candidate6.md) removes JR winners that fail SOME or EVERY until nothing changes. The 2019 paper suggested solver-based search for these questions. The [GPU pilot](s5/creative/gpu-conflict/gpu-conflict-report.md) cross-checks selected results on the CPU. The [largest run](s5/maxgpu/deep-019-summary.json) covers eight overlapping families of 524,288 profiles, not the whole domain. Raw checkpoints are private, available on request.
 
-A separate [depth-one SMT pilot](s5/depth-one/README.md) searched for a profile where every JR committee misses a candidate forced by one ballot change. It found no such witness (UNSAT) at 23 of its 30 (m, k) settings; the other 7 were not run. That rules out depth-one witnesses there, not deeper ones, and does not show that a rule exists.
+A separate [depth-one SMT pilot](s5/depth-one/README.md) searched for a profile where every JR committee misses a candidate forced by one ballot change. It found no such witness (UNSAT) at 23 of its 30 (m, k, definition) settings; the other 7 were not run. That rules out depth-one witnesses there, not deeper ones, and does not show that a rule exists.
 
 ## How to check it
 
