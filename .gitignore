@@ -10,3 +10,4 @@ verify/nonvacuity
 verify/price-queries
 verify/compare-sm2
 verify/original-sm
+verify/*.partial
