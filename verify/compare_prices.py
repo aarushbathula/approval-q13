@@ -2,6 +2,7 @@ import ast,json,itertools,subprocess,time
 from pathlib import Path
 root=Path(__file__).resolve().parent
 import sys
+EXPECTED_CHECKS=145394 # for the five committed certificate files; update if they are regenerated with other settings
 if not (root/'price-queries').exists():
  sys.exit('price-queries is missing. Run: sh verify/build.sh')
 source=root.parent/'audit-checks/price.py'
@@ -34,3 +35,4 @@ with (root/'price-mismatches.jsonl').open('w') as mismatch:
 proc.stdin.close();assert proc.wait()==0
 print(json.dumps({'total_checks':total,'exact_infeasible':infeasible,'seconds':time.monotonic()-start,'results':results}),flush=True)
 if any(x['mismatches'] for x in results): sys.exit(1)
+if total!=EXPECTED_CHECKS: sys.exit(f'expected {EXPECTED_CHECKS} checks, ran {total}: certificate files are missing or incomplete')

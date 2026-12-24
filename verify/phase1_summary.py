@@ -14,5 +14,6 @@ for f in inputs:
   assert x['deletions']==y['ordered_weighted_deletions']
   assert bool(x['empty_profiles'])==bool(y['empty_profiles'])
   rows.append({'n':x['n'],'m':x['m'],'k':x['k'],'representation':x['representation'],'version':x['version'],'ordered_deletions':x['deletions'],'multiset_deletions':y['deletions'],'starting_SM':x['starting_SM'],'compatible':not x['empty_profiles'],'orbit_hash_matches':True,'symmetry_mismatches':0})
+if len(rows)!=64: raise SystemExit(f'expected 64 cases, found {len(rows)}; A-comparison.json left unchanged.')
 (r/'A-comparison.json').write_text(json.dumps(rows,indent=2)+'\n')
 print('64 cases; every ordered profile compared with its sorted representative; all orbit hashes and weighted deletion counts agree.')
