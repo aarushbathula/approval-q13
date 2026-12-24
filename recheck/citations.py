@@ -3,7 +3,7 @@ def get(u):
     for t in range(3):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'python-urllib'}),timeout=25))
         except Exception as e: err=e; time.sleep(4)
-    print('FAIL',u[:110],err)
+    raise SystemExit(f'request failed 3 times, no citation counts written: {u[:110]} {err}')
 def oa(title):
     d=get('https://api.openalex.org/works?per-page=5&search='+urllib.parse.quote(title)+'&select=id,doi,title,publication_year,cited_by_count')
     for r in (d or {}).get('results',[]): print('  cand',r['id'],r['publication_year'],r['cited_by_count'],r['doi'],r['title'][:90])
