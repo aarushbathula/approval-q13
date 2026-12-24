@@ -1,7 +1,9 @@
 """Local stand-in for the Qualia client, for running the scripts in this repository.
 
 It implements the subset of the API that the scripts use:
-  await add_evidence(kind, description=..., **fields)  -> appends a JSON line to results/evidence.jsonl
+  await add_evidence(kind, description=..., **fields)  -> appends a JSON line to results/evidence.jsonl.
+                                                          `kind` names a variable in the calling function;
+                                                          its value is saved as "value".
   table(name, title=None, replace_own=False)           -> a table handle
   await table.write(rows, row_ids=None)                 -> saves results/tables/<name>.json (rows are appended)
   await table.read()                                    -> loads results/tables/<name>.json, or raises
@@ -15,6 +17,7 @@ import asyncio
 import json
 import os
 import re
+import sys
 import time
 from pathlib import Path
 
@@ -35,12 +38,28 @@ def _safe(name: str) -> str:
     return re.sub(r"[^A-Za-z0-9._-]+", "_", name).strip("_") or "table"
 
 
-async def add_evidence(kind, description=None, **fields):
-    rec = {"kind": kind, "description": description, "time": time.time(), **fields}
+def add_evidence(kind, description=None, **fields):
+    # Not async itself, so that the calling frame is the script's own function.
+    if "value" not in fields:
+        caller = sys._getframe(1)
+        for scope in (caller.f_locals, caller.f_globals):
+            if kind in scope:
+                fields["value"] = scope[kind]
+                break
+        else:
+            raise LookupError(f"add_evidence({kind!r}): the caller has no variable with that name, so there is no value to save")
+    return _append_evidence({"kind": kind, "description": description, "time": time.time(), **fields})
+
+
+async def _append_evidence(rec):
+    try:
+        line = json.dumps(rec, default=str)
+    except TypeError:                                  # e.g. a dict with tuple keys
+        line = json.dumps({**rec, "value": repr(rec["value"])}, default=str)
     path = _root() / "evidence.jsonl"
     with path.open("a", encoding="utf-8") as fh:
-        fh.write(json.dumps(rec, default=str) + "\n")
-    return {"ok": True, "store": "local", "kind": kind, "file": str(path)}
+        fh.write(line + "\n")
+    return {"ok": True, "store": "local", "kind": rec["kind"], "file": str(path)}
 
 
 class _Table:
