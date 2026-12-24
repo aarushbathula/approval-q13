@@ -6,6 +6,8 @@ Checked on every anonymous profile (a multiset of ballots) with n voters and m c
 the (n, m) bounds listed in DOMAINS:
   1. F(A) is nonempty.
   2. Every winner in F(A) satisfies EJR (for l = 1 and l = 2; JR is the l = 1 case).
+     Checked twice, by voter coalitions and by candidate sets, and the two tests must agree on
+     every pair of candidates, winning or not. The rule itself uses only the first.
   3. SOME and EVERY for every ballot change B -> B ∪ X with nonempty X, |X| <= 2 and X not inside B.
 Ballots are bitmasks over candidates. Only standard-library Python is used.
 """
@@ -36,6 +38,23 @@ def ejr_ok(pair, ballots, n, ell):
     return True
 
 
+def ejr_ok_by_candidates(pair, ballots, m, ell):
+    """The same EJR test, written separately: loop over the ell-candidate sets a group could agree on.
+
+    A violating group agreeing on T exists iff the voters who approve all of T and have fewer than
+    ell approved winners are numerous enough by themselves.
+    """
+    n = len(ballots)
+    unhappy = [b for b in ballots if pop(b & pair) < ell]
+    if len(unhappy) * K < ell * n:
+        return True
+    for T in itertools.combinations(range(m), ell):
+        T = sum(1 << c for c in T)
+        if sum(b & T == T for b in unhappy) * K >= ell * n:
+            return False
+    return True
+
+
 def rule(ballots, m):
     """F(A) for a tuple of ballots; returns a list of winning pairs (bitmasks)."""
     score = [sum(1 for b in ballots if b >> c & 1) for c in range(m)]
@@ -60,16 +79,21 @@ def main():
             return cache[profile]
 
         profiles = [tuple(sorted(p)) for p in itertools.combinations_with_replacement(ballots_all, n)]
+        pairs = [(1 << a) | (1 << c) for a, c in itertools.combinations(range(m), 2)]
         Xs = [x for x in range(1, 1 << m) if pop(x) <= K]
         for P in profiles:
             total_profiles += 1
             W = F(P)
+            for pair in pairs:
+                for ell in (1, 2):
+                    if ejr_ok(pair, P, n, ell) != ejr_ok_by_candidates(pair, P, m, ell):
+                        failures.append(("EJR tests disagree", n, m, P, pair, ell))
             if not W:
                 failures.append(("empty", n, m, P))
                 continue
             for W_ in W:
                 for ell in (1, 2):
-                    if not ejr_ok(W_, list(P), n, ell):
+                    if not ejr_ok_by_candidates(W_, P, m, ell):
                         failures.append(("EJR", n, m, P, W_, ell))
             for B in set(P):
                 i = P.index(B)
