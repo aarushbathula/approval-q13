@@ -20,7 +20,9 @@ def main():
         if out.exists():
             old=json.loads(out.read_text())
             if old.get('finished'):
-                if old['status'] in ('SAT','FAILED'): return
+                if old['status'] in ('SAT','FAILED'):
+                    print(m,k,d,old['status'],'(stored result)',flush=True)
+                    return int(old['status']=='FAILED')
                 continue
         remaining=int(plan['total_search_seconds']-prior-(time.monotonic()-start))
         if remaining<1: break
@@ -29,12 +31,14 @@ def main():
         with (raw/f'm{m}-k{k}-{d}.log').open('a') as log:
             proc=subprocess.run(args,stdout=log,stderr=subprocess.STDOUT)
         if proc.returncode or not out.exists():
-            atomic(ROOT/'batch_failure.json',dict(domain=[m,k,d],exit_code=proc.returncode)); return
+            atomic(ROOT/'batch_failure.json',dict(domain=[m,k,d],exit_code=proc.returncode))
+            print(m,k,d,'search failed; see batch_failure.json',file=sys.stderr); return 1
         result=json.loads(out.read_text())
         print(m,k,d,result['status'],result.get('wall_seconds'),flush=True)
         # history.json is a report input that is not published; a clean clone keeps the stored report.
         if (ROOT/'history.json').exists(): subprocess.run([sys.executable,str(ROOT/'make_report.py')],check=True)
-        if result['status'] in ('SAT','FAILED'): return
+        if result['status'] in ('SAT','FAILED'): return int(result['status']=='FAILED')
     atomic(ROOT/'batch_complete.json',dict(wall_seconds=time.monotonic()-start,prior_seconds=prior))
+    return 0
 
-if __name__=='__main__': main()
+if __name__=='__main__': sys.exit(main())
